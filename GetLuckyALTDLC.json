@@ -1,0 +1,4609 @@
+Rasputin({
+  "MapName": "Rasputin",
+  "JDVersion": 2016,
+  "OriginalJDVersion": 2,
+  "Artist": "Daft Punk Ft. Pharrell Williams",
+  "Title": "Get Lucky",
+  "Credits": "Written by Thomas Bangalter, Guy Manuel Homem Christo, Pharrell Williams and Nile Rodgers. Published by More Water From Nazareth (ASCAP) / EMI April Music (Canada) Ltd. (SOCAN) XLC Music (BMI) / Sony/ATV Music Publishing Canada (SOCAN) / Imagem Music, BMI. All Rights Reserved. Used With Permission. Courtesy of Daft Life Limited under exclusive license to Columbia Records, a unit of Sony Music Entertainment. By arrangement with Sony Music Licensing.  All rights of the producer and other rightholders to the recorded work reserved. Unless otherwise authorized, the duplication, rental, loan, exchange or use of this video game for public performance, broadcasting and online distribution to the public are prohibited.",
+  "NumCoach": 1,
+  "CountInProgression": 1,
+  "DancerName": "Unknown Dancer",
+  "LocaleID": 12631,
+  "MojoValue": 0,
+  "Status": 3,
+  "LyricsType": 0,
+  "BackgroundType": 0,
+  "Difficulty": 4,
+  "DefaultColors": {
+    "lyrics": "0xFFFFFF00",
+    "theme": "0xFFFFFFFF",
+    "songColor_1A": "0xFF444444",
+    "songColor_1B": "0xFF111111",
+    "songColor_2A": "0xFFAAAAAA",
+    "songColor_2B": "0xFF777777"
+  },
+  "lyricsColor": "#FFFF00",
+  "videoOffset": 0,
+  "beats": [
+    0,
+    517,
+    1034,
+    1551,
+    2068,
+    2585,
+    3102,
+    3620,
+    4137,
+    4654,
+    5171,
+    5688,
+    6205,
+    6722,
+    7239,
+    7756,
+    8273,
+    8790,
+    9307,
+    9824,
+    10341,
+    10859,
+    11376,
+    11893,
+    12410,
+    12927,
+    13444,
+    13961,
+    14478,
+    14995,
+    15512,
+    16029,
+    16546,
+    17063,
+    17580,
+    18098,
+    18615,
+    19132,
+    19649,
+    20166,
+    20683,
+    21200,
+    21717,
+    22234,
+    22751,
+    23268,
+    23785,
+    24302,
+    24820,
+    25337,
+    25854,
+    26371,
+    26888,
+    27405,
+    27922,
+    28439,
+    28956,
+    29473,
+    29990,
+    30507,
+    31024,
+    31541,
+    32059,
+    32576,
+    33093,
+    33610,
+    34127,
+    34644,
+    35161,
+    35678,
+    36195,
+    36712,
+    37229,
+    37746,
+    38263,
+    38781,
+    39298,
+    39815,
+    40332,
+    40849,
+    41366,
+    41883,
+    42400,
+    42917,
+    43434,
+    43951,
+    44468,
+    44985,
+    45502,
+    46020,
+    46537,
+    47054,
+    47571,
+    48088,
+    48605,
+    49122,
+    49639,
+    50156,
+    50673,
+    51190,
+    51707,
+    52224,
+    52741,
+    53259,
+    53776,
+    54293,
+    54810,
+    55327,
+    55844,
+    56361,
+    56878,
+    57395,
+    57912,
+    58429,
+    58946,
+    59463,
+    59981,
+    60498,
+    61015,
+    61532,
+    62049,
+    62566,
+    63083,
+    63600,
+    64117,
+    64634,
+    65151,
+    65668,
+    66185,
+    66702,
+    67220,
+    67737,
+    68254,
+    68771,
+    69288,
+    69805,
+    70322,
+    70839,
+    71356,
+    71873,
+    72390,
+    72907,
+    73424,
+    73942,
+    74459,
+    74976,
+    75493,
+    76010,
+    76527,
+    77044,
+    77561,
+    78078,
+    78595,
+    79112,
+    79629,
+    80146,
+    80663,
+    81181,
+    81698,
+    82215,
+    82732,
+    83249,
+    83766,
+    84283,
+    84800,
+    85317,
+    85834,
+    86351,
+    86868,
+    87385,
+    87902,
+    88420,
+    88937,
+    89454,
+    89971,
+    90488,
+    91005,
+    91522,
+    92039,
+    92556,
+    93073,
+    93590,
+    94107,
+    94624,
+    95142,
+    95659,
+    96176,
+    96693,
+    97210,
+    97727,
+    98244,
+    98761,
+    99278,
+    99795,
+    100312,
+    100829,
+    101346,
+    101863,
+    102381,
+    102898,
+    103415,
+    103932,
+    104449,
+    104966,
+    105483,
+    106000,
+    106517,
+    107034,
+    107551,
+    108068,
+    108585,
+    109103,
+    109620,
+    110137,
+    110654,
+    111171,
+    111688,
+    112205,
+    112722,
+    113239,
+    113756,
+    114273,
+    114790,
+    115307,
+    115824,
+    116342,
+    116859,
+    117376,
+    117893,
+    118410,
+    118927,
+    119444,
+    119961,
+    120478,
+    120995,
+    121512,
+    122029,
+    122546,
+    123063,
+    123581,
+    124098,
+    124615,
+    125132,
+    125649,
+    126166,
+    126683,
+    127200,
+    127717,
+    128234,
+    128751,
+    129268,
+    129785,
+    130303,
+    130820,
+    131337,
+    131854,
+    132371,
+    132888,
+    133405,
+    133922,
+    134439,
+    134956,
+    135473,
+    135990,
+    136507,
+    137024,
+    137542,
+    138059,
+    138576,
+    139093,
+    139610,
+    140127,
+    140644,
+    141161,
+    141678,
+    142195,
+    142712,
+    143229,
+    143746,
+    144263,
+    144781,
+    145298,
+    145815,
+    146332,
+    146849,
+    147366,
+    147883,
+    148400,
+    148917,
+    149434,
+    149951,
+    150468,
+    150985,
+    151503,
+    152020,
+    152537,
+    153054,
+    153571,
+    154088,
+    154605,
+    155122,
+    155639,
+    156156,
+    156673,
+    157190,
+    157707,
+    158224,
+    158742,
+    159259,
+    159776,
+    160293,
+    160810,
+    161327,
+    161844,
+    162361,
+    162878,
+    163395,
+    163912,
+    164429,
+    164946,
+    165464,
+    165981,
+    166498,
+    167015,
+    167532,
+    168049,
+    168566,
+    169083,
+    169600,
+    170117,
+    170634,
+    171151,
+    171668,
+    172185,
+    172703,
+    173220,
+    173737,
+    174254,
+    174771,
+    175288,
+    175805,
+    176322,
+    176839,
+    177356,
+    177873,
+    178390,
+    178907,
+    179424,
+    179942,
+    180459,
+    180976,
+    181493,
+    182010,
+    182527,
+    183044,
+    183561,
+    184078,
+    184595,
+    185112,
+    185629,
+    186146,
+    186664,
+    187181,
+    187698,
+    188215,
+    188732,
+    189249,
+    189766,
+    190283,
+    190800,
+    191317,
+    191834,
+    192351,
+    192868,
+    193385,
+    193903,
+    194420,
+    194937,
+    195454,
+    195971,
+    196488,
+    197005,
+    197522,
+    198039,
+    198556,
+    199073,
+    199590,
+    200107,
+    200625,
+    201142,
+    201659,
+    202176,
+    202693,
+    203210,
+    203727,
+    204244,
+    204761,
+    205278,
+    205795,
+    206312,
+    206829,
+    207346,
+    207864,
+    208381,
+    208898,
+    209415,
+    209932,
+    210449,
+    210966,
+    211483,
+    212000,
+    212517,
+    213034,
+    213551,
+    214068,
+    214585,
+    215103,
+    215620,
+    216137,
+    216654,
+    217171,
+    217688,
+    218205,
+    218722,
+    219239,
+    219756,
+    220273,
+    220790,
+    221307,
+    221825,
+    222342,
+    222859,
+    223376,
+    223893,
+    224410,
+    224927,
+    225444,
+    225961,
+    226478,
+    226995,
+    227512,
+    228029,
+    228546,
+    229064,
+    229581,
+    230098,
+    230615,
+    231132,
+    231649,
+    232166,
+    232683,
+    233200,
+    233717,
+    234234,
+    234751,
+    235268,
+    235785,
+    236303,
+    236820,
+    237337,
+    237854,
+    238371,
+    238888,
+    239405,
+    239922,
+    240439,
+    240956,
+    241473
+  ],
+  "AudioPreview": {
+    "coverflow": {
+      "startBeat": 195
+    },
+    "prelobby": {
+      "startBeat": 132
+    }
+  },
+  "pictos": [
+    {
+      "time": 3620,
+      "duration": 582,
+      "name": "snapr_clap"
+    },
+    {
+      "time": 4654,
+      "duration": 582,
+      "name": "snapl_clap"
+    },
+    {
+      "time": 10341,
+      "duration": 583,
+      "name": "rollr_floorf_f"
+    },
+    {
+      "time": 12410,
+      "duration": 711,
+      "name": "magicopenr_f"
+    },
+    {
+      "time": 14478,
+      "duration": 582,
+      "name": "rolll_floorf_f"
+    },
+    {
+      "time": 16546,
+      "duration": 711,
+      "name": "magicopenl_f"
+    },
+    {
+      "time": 18615,
+      "duration": 582,
+      "name": "whip_p"
+    },
+    {
+      "time": 19132,
+      "duration": 625,
+      "name": "whipend_punch"
+    },
+    {
+      "time": 22751,
+      "duration": 409,
+      "name": "guitar_p_shake"
+    },
+    {
+      "time": 24820,
+      "duration": 517,
+      "name": "sbaml_punch"
+    },
+    {
+      "time": 25337,
+      "duration": 323,
+      "name": "sbamdown_p"
+    },
+    {
+      "time": 25854,
+      "duration": 474,
+      "name": "sbamr_punch"
+    },
+    {
+      "time": 26888,
+      "duration": 582,
+      "name": "whip_p"
+    },
+    {
+      "time": 27405,
+      "duration": 625,
+      "name": "whipend_punch"
+    },
+    {
+      "time": 31024,
+      "duration": 409,
+      "name": "guitar_p_shake"
+    },
+    {
+      "time": 32576,
+      "duration": 646,
+      "name": "fastspin_f"
+    },
+    {
+      "time": 35161,
+      "duration": 474,
+      "name": "wiper_p"
+    },
+    {
+      "time": 35721,
+      "duration": 474,
+      "name": "wipel_p"
+    },
+    {
+      "time": 36195,
+      "duration": 560,
+      "name": "wiper_shake"
+    },
+    {
+      "time": 37229,
+      "duration": 474,
+      "name": "wipel_p"
+    },
+    {
+      "time": 37638,
+      "duration": 474,
+      "name": "wiper_p"
+    },
+    {
+      "time": 38263,
+      "duration": 561,
+      "name": "wipel_shake"
+    },
+    {
+      "time": 39298,
+      "duration": 517,
+      "name": "stylishright_f"
+    },
+    {
+      "time": 40354,
+      "duration": 538,
+      "name": "micheal_p"
+    },
+    {
+      "time": 41366,
+      "duration": 517,
+      "name": "travoltaleft_f"
+    },
+    {
+      "time": 43434,
+      "duration": 474,
+      "name": "wiper_p"
+    },
+    {
+      "time": 43994,
+      "duration": 474,
+      "name": "wipel_p"
+    },
+    {
+      "time": 44468,
+      "duration": 560,
+      "name": "wiper_shake"
+    },
+    {
+      "time": 45502,
+      "duration": 475,
+      "name": "wipel_p"
+    },
+    {
+      "time": 45912,
+      "duration": 474,
+      "name": "wiper_p"
+    },
+    {
+      "time": 46537,
+      "duration": 560,
+      "name": "wipel_shake"
+    },
+    {
+      "time": 47571,
+      "duration": 517,
+      "name": "stylishright_f"
+    },
+    {
+      "time": 48627,
+      "duration": 538,
+      "name": "micheal_p_gold"
+    },
+    {
+      "time": 49639,
+      "duration": 517,
+      "name": "travoltaleft_f"
+    },
+    {
+      "time": 51707,
+      "duration": 259,
+      "name": "happydancel_g"
+    },
+    {
+      "time": 52741,
+      "duration": 259,
+      "name": "happydancer_g"
+    },
+    {
+      "time": 55844,
+      "duration": 345,
+      "name": "rollup_f"
+    },
+    {
+      "time": 56878,
+      "duration": 388,
+      "name": "rolldown_f"
+    },
+    {
+      "time": 57912,
+      "duration": 495,
+      "name": "prepareget_g"
+    },
+    {
+      "time": 58946,
+      "duration": 237,
+      "name": "getlucky_p_shake"
+    },
+    {
+      "time": 59981,
+      "duration": 259,
+      "name": "happydancel_g"
+    },
+    {
+      "time": 61015,
+      "duration": 259,
+      "name": "happydancer_g"
+    },
+    {
+      "time": 64117,
+      "duration": 345,
+      "name": "rollup_f"
+    },
+    {
+      "time": 65151,
+      "duration": 388,
+      "name": "rolldown_f"
+    },
+    {
+      "time": 66185,
+      "duration": 495,
+      "name": "prepareget_g"
+    },
+    {
+      "time": 67220,
+      "duration": 237,
+      "name": "getlucky_p_shake"
+    },
+    {
+      "time": 68254,
+      "duration": 495,
+      "name": "prepareget_g"
+    },
+    {
+      "time": 69288,
+      "duration": 237,
+      "name": "getlucky_p_shake"
+    },
+    {
+      "time": 76527,
+      "duration": 582,
+      "name": "rollr_floorf_f"
+    },
+    {
+      "time": 78595,
+      "duration": 711,
+      "name": "magicopenr_f"
+    },
+    {
+      "time": 80663,
+      "duration": 583,
+      "name": "rolll_floorf_f"
+    },
+    {
+      "time": 82732,
+      "duration": 711,
+      "name": "magicopenl_f"
+    },
+    {
+      "time": 84800,
+      "duration": 582,
+      "name": "whip_p"
+    },
+    {
+      "time": 85317,
+      "duration": 625,
+      "name": "whipend_punch"
+    },
+    {
+      "time": 88937,
+      "duration": 409,
+      "name": "guitar_p_shake"
+    },
+    {
+      "time": 91005,
+      "duration": 517,
+      "name": "sbaml_punch"
+    },
+    {
+      "time": 91522,
+      "duration": 323,
+      "name": "sbamdown_p"
+    },
+    {
+      "time": 92039,
+      "duration": 474,
+      "name": "sbamr_punch"
+    },
+    {
+      "time": 93073,
+      "duration": 582,
+      "name": "whip_p"
+    },
+    {
+      "time": 93590,
+      "duration": 625,
+      "name": "whipend_punch"
+    },
+    {
+      "time": 97210,
+      "duration": 409,
+      "name": "guitar_p_shake"
+    },
+    {
+      "time": 99278,
+      "duration": 495,
+      "name": "slide_f"
+    },
+    {
+      "time": 101346,
+      "duration": 474,
+      "name": "wiper_p"
+    },
+    {
+      "time": 101906,
+      "duration": 475,
+      "name": "wipel_p"
+    },
+    {
+      "time": 102381,
+      "duration": 560,
+      "name": "wiper_shake"
+    },
+    {
+      "time": 103415,
+      "duration": 474,
+      "name": "wipel_p"
+    },
+    {
+      "time": 103824,
+      "duration": 474,
+      "name": "wiper_p"
+    },
+    {
+      "time": 104449,
+      "duration": 560,
+      "name": "wipel_shake"
+    },
+    {
+      "time": 105483,
+      "duration": 517,
+      "name": "stylishright_f"
+    },
+    {
+      "time": 106539,
+      "duration": 538,
+      "name": "micheal_p"
+    },
+    {
+      "time": 107551,
+      "duration": 517,
+      "name": "travoltaleft_f"
+    },
+    {
+      "time": 109620,
+      "duration": 474,
+      "name": "wiper_p"
+    },
+    {
+      "time": 110180,
+      "duration": 474,
+      "name": "wipel_p"
+    },
+    {
+      "time": 110654,
+      "duration": 560,
+      "name": "wiper_shake"
+    },
+    {
+      "time": 111688,
+      "duration": 474,
+      "name": "wipel_p"
+    },
+    {
+      "time": 112097,
+      "duration": 474,
+      "name": "wiper_p"
+    },
+    {
+      "time": 112722,
+      "duration": 560,
+      "name": "wipel_shake"
+    },
+    {
+      "time": 113756,
+      "duration": 517,
+      "name": "stylishright_f"
+    },
+    {
+      "time": 114790,
+      "duration": 539,
+      "name": "micheal_p_gold"
+    },
+    {
+      "time": 115824,
+      "duration": 518,
+      "name": "travoltaleft_f"
+    },
+    {
+      "time": 117893,
+      "duration": 259,
+      "name": "happydancel_g"
+    },
+    {
+      "time": 118927,
+      "duration": 259,
+      "name": "happydancer_g"
+    },
+    {
+      "time": 122029,
+      "duration": 345,
+      "name": "rollup_f"
+    },
+    {
+      "time": 123063,
+      "duration": 389,
+      "name": "rolldown_f"
+    },
+    {
+      "time": 124098,
+      "duration": 495,
+      "name": "prepareget_g"
+    },
+    {
+      "time": 125132,
+      "duration": 237,
+      "name": "getlucky_p_shake"
+    },
+    {
+      "time": 126166,
+      "duration": 259,
+      "name": "happydancel_g"
+    },
+    {
+      "time": 127200,
+      "duration": 259,
+      "name": "happydancer_g"
+    },
+    {
+      "time": 130303,
+      "duration": 345,
+      "name": "rollup_f"
+    },
+    {
+      "time": 131337,
+      "duration": 388,
+      "name": "rolldown_f"
+    },
+    {
+      "time": 132371,
+      "duration": 495,
+      "name": "prepareget_g"
+    },
+    {
+      "time": 133405,
+      "duration": 237,
+      "name": "getlucky_p_shake"
+    },
+    {
+      "time": 134439,
+      "duration": 495,
+      "name": "prepareget_g"
+    },
+    {
+      "time": 136507,
+      "duration": 302,
+      "name": "doubleelbow_f"
+    },
+    {
+      "time": 138576,
+      "duration": 495,
+      "name": "prepareget_g"
+    },
+    {
+      "time": 140644,
+      "duration": 302,
+      "name": "doubleelbow_f"
+    },
+    {
+      "time": 143229,
+      "duration": 646,
+      "name": "robotr_p"
+    },
+    {
+      "time": 144263,
+      "duration": 733,
+      "name": "robotopen_p"
+    },
+    {
+      "time": 145298,
+      "duration": 582,
+      "name": "robotup_p"
+    },
+    {
+      "time": 145815,
+      "duration": 668,
+      "name": "robotdown_f"
+    },
+    {
+      "time": 147366,
+      "duration": 754,
+      "name": "robotround_f"
+    },
+    {
+      "time": 148917,
+      "duration": 625,
+      "name": "armnear_p"
+    },
+    {
+      "time": 149671,
+      "duration": 819,
+      "name": "armout_f"
+    },
+    {
+      "time": 150985,
+      "duration": 669,
+      "name": "robotwalkup_floorf"
+    },
+    {
+      "time": 152020,
+      "duration": 323,
+      "name": "robotwalkdown_p"
+    },
+    {
+      "time": 153054,
+      "duration": 689,
+      "name": "roboreachr_p"
+    },
+    {
+      "time": 154088,
+      "duration": 732,
+      "name": "robotopen_p"
+    },
+    {
+      "time": 155122,
+      "duration": 345,
+      "name": "magicball_p"
+    },
+    {
+      "time": 155661,
+      "duration": 495,
+      "name": "magicballfeet_shake"
+    },
+    {
+      "time": 156673,
+      "duration": 431,
+      "name": "inversemagicball_f"
+    },
+    {
+      "time": 157707,
+      "duration": 495,
+      "name": "inversemagicballfeet_shake"
+    },
+    {
+      "time": 158742,
+      "duration": 668,
+      "name": "robotwalkdownl_floorf"
+    },
+    {
+      "time": 160293,
+      "duration": 323,
+      "name": "robotwalkupl_p"
+    },
+    {
+      "time": 161327,
+      "duration": 689,
+      "name": "robotreachl_p"
+    },
+    {
+      "time": 162361,
+      "duration": 732,
+      "name": "robotopen_p"
+    },
+    {
+      "time": 163395,
+      "duration": 345,
+      "name": "magicball_p"
+    },
+    {
+      "time": 163934,
+      "duration": 495,
+      "name": "magicballfeet_shake"
+    },
+    {
+      "time": 164946,
+      "duration": 432,
+      "name": "inversemagicball_f"
+    },
+    {
+      "time": 165981,
+      "duration": 495,
+      "name": "inversemagicballfeet_shake"
+    },
+    {
+      "time": 168049,
+      "duration": 646,
+      "name": "robotr_p"
+    },
+    {
+      "time": 169083,
+      "duration": 732,
+      "name": "robotopen_p"
+    },
+    {
+      "time": 170117,
+      "duration": 582,
+      "name": "robotup_p"
+    },
+    {
+      "time": 170634,
+      "duration": 668,
+      "name": "robotdown_f"
+    },
+    {
+      "time": 172185,
+      "duration": 755,
+      "name": "robotround_f"
+    },
+    {
+      "time": 173737,
+      "duration": 625,
+      "name": "armnear_p"
+    },
+    {
+      "time": 174491,
+      "duration": 819,
+      "name": "armout_f"
+    },
+    {
+      "time": 175805,
+      "duration": 474,
+      "name": "wiper_p"
+    },
+    {
+      "time": 176365,
+      "duration": 474,
+      "name": "wipel_p"
+    },
+    {
+      "time": 176839,
+      "duration": 560,
+      "name": "wiper_shake"
+    },
+    {
+      "time": 177873,
+      "duration": 474,
+      "name": "wipel_p"
+    },
+    {
+      "time": 178282,
+      "duration": 474,
+      "name": "wiper_p"
+    },
+    {
+      "time": 178907,
+      "duration": 560,
+      "name": "wipel_shake"
+    },
+    {
+      "time": 179942,
+      "duration": 517,
+      "name": "stylishright_f"
+    },
+    {
+      "time": 180976,
+      "duration": 539,
+      "name": "doublemicheal_p"
+    },
+    {
+      "time": 182010,
+      "duration": 517,
+      "name": "travoltaleft_f"
+    },
+    {
+      "time": 184078,
+      "duration": 474,
+      "name": "wiper_p"
+    },
+    {
+      "time": 184638,
+      "duration": 474,
+      "name": "wipel_p"
+    },
+    {
+      "time": 185112,
+      "duration": 560,
+      "name": "wiper_shake"
+    },
+    {
+      "time": 186146,
+      "duration": 475,
+      "name": "wipel_p"
+    },
+    {
+      "time": 186556,
+      "duration": 474,
+      "name": "wiper_p"
+    },
+    {
+      "time": 187181,
+      "duration": 560,
+      "name": "wipel_shake"
+    },
+    {
+      "time": 188215,
+      "duration": 517,
+      "name": "stylishright_f"
+    },
+    {
+      "time": 189249,
+      "duration": 539,
+      "name": "doublemicheal_gold"
+    },
+    {
+      "time": 190283,
+      "duration": 517,
+      "name": "travoltaleft_f"
+    },
+    {
+      "time": 192351,
+      "duration": 259,
+      "name": "happydancel_g"
+    },
+    {
+      "time": 193385,
+      "duration": 259,
+      "name": "happydancer_g"
+    },
+    {
+      "time": 196488,
+      "duration": 345,
+      "name": "rollup_f"
+    },
+    {
+      "time": 197522,
+      "duration": 388,
+      "name": "rolldown_f"
+    },
+    {
+      "time": 198556,
+      "duration": 495,
+      "name": "prepareget_g"
+    },
+    {
+      "time": 199590,
+      "duration": 237,
+      "name": "getlucky_p_shake"
+    },
+    {
+      "time": 200625,
+      "duration": 259,
+      "name": "happydancel_g"
+    },
+    {
+      "time": 201659,
+      "duration": 259,
+      "name": "happydancer_g"
+    },
+    {
+      "time": 204761,
+      "duration": 345,
+      "name": "rollup_f"
+    },
+    {
+      "time": 205795,
+      "duration": 388,
+      "name": "rolldown_f"
+    },
+    {
+      "time": 206829,
+      "duration": 495,
+      "name": "prepareget_g"
+    },
+    {
+      "time": 207864,
+      "duration": 237,
+      "name": "getlucky_p_shake"
+    },
+    {
+      "time": 208898,
+      "duration": 495,
+      "name": "prepareget_g"
+    },
+    {
+      "time": 209932,
+      "duration": 237,
+      "name": "getlucky_p_shake"
+    },
+    {
+      "time": 217171,
+      "duration": 280,
+      "name": "crossdance_p"
+    },
+    {
+      "time": 217688,
+      "duration": 388,
+      "name": "crossdance_clap"
+    },
+    {
+      "time": 219239,
+      "duration": 668,
+      "name": "shakeroundl_floorf"
+    },
+    {
+      "time": 221307,
+      "duration": 281,
+      "name": "crossdance_p"
+    },
+    {
+      "time": 221825,
+      "duration": 388,
+      "name": "crossdance_clap"
+    },
+    {
+      "time": 223376,
+      "duration": 668,
+      "name": "shakeroundr_floorf"
+    },
+    {
+      "time": 225444,
+      "duration": 323,
+      "name": "punchdownr_f"
+    },
+    {
+      "time": 226521,
+      "duration": 323,
+      "name": "punchdownl_f"
+    },
+    {
+      "time": 229581,
+      "duration": 582,
+      "name": "rollr_floorf_f"
+    },
+    {
+      "time": 231649,
+      "duration": 711,
+      "name": "magicopenr_f"
+    },
+    {
+      "time": 233717,
+      "duration": 323,
+      "name": "punchdownr_f"
+    },
+    {
+      "time": 234794,
+      "duration": 323,
+      "name": "punchdownl_f"
+    },
+    {
+      "time": 237854,
+      "duration": 582,
+      "name": "rolll_floorf_f"
+    }
+  ],
+  "goldMoves": [
+    {
+      "time": 49122,
+      "duration": 517,
+      "effectType": 0
+    },
+    {
+      "time": 115307,
+      "duration": 517,
+      "effectType": 0
+    },
+    {
+      "time": 189766,
+      "duration": 517,
+      "effectType": 0
+    }
+  ],
+  "lyrics": [
+    {
+      "time": 17063,
+      "duration": 259,
+      "text": "Like ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 17322,
+      "duration": 258,
+      "text": "the ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 17580,
+      "duration": 259,
+      "text": "leg",
+      "isLineEnding": 0
+    },
+    {
+      "time": 17839,
+      "duration": 130,
+      "text": "end ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 17969,
+      "duration": 258,
+      "text": "of ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 18227,
+      "duration": 259,
+      "text": "the ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 18486,
+      "duration": 258,
+      "text": "phoe",
+      "isLineEnding": 0
+    },
+    {
+      "time": 18744,
+      "duration": 388,
+      "text": "nix ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 19800,
+      "duration": 215,
+      "text": "huh",
+      "isLineEnding": 1
+    },
+    {
+      "time": 21459,
+      "duration": 258,
+      "text": "All ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 21717,
+      "duration": 388,
+      "text": "ends ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 22105,
+      "duration": 258,
+      "text": "with ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 22363,
+      "duration": 259,
+      "text": "be",
+      "isLineEnding": 0
+    },
+    {
+      "time": 22622,
+      "duration": 258,
+      "text": "gin",
+      "isLineEnding": 0
+    },
+    {
+      "time": 22880,
+      "duration": 388,
+      "text": "nings",
+      "isLineEnding": 1
+    },
+    {
+      "time": 25596,
+      "duration": 258,
+      "text": "What ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 25854,
+      "duration": 259,
+      "text": "keeps ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 26113,
+      "duration": 129,
+      "text": "the ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 26242,
+      "duration": 258,
+      "text": "pla",
+      "isLineEnding": 0
+    },
+    {
+      "time": 26500,
+      "duration": 259,
+      "text": "net ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 26759,
+      "duration": 258,
+      "text": "spin",
+      "isLineEnding": 0
+    },
+    {
+      "time": 27017,
+      "duration": 388,
+      "text": "nin' ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 28698,
+      "duration": 258,
+      "text": "ah ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 28956,
+      "duration": 517,
+      "text": "ah",
+      "isLineEnding": 1
+    },
+    {
+      "time": 29732,
+      "duration": 258,
+      "text": "The ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 29990,
+      "duration": 259,
+      "text": "force ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 30249,
+      "duration": 129,
+      "text": "from ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 30378,
+      "duration": 258,
+      "text": "the ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 30636,
+      "duration": 259,
+      "text": "be",
+      "isLineEnding": 0
+    },
+    {
+      "time": 30895,
+      "duration": 258,
+      "text": "gin",
+      "isLineEnding": 0
+    },
+    {
+      "time": 31153,
+      "duration": 388,
+      "text": "ning",
+      "isLineEnding": 1
+    },
+    {
+      "time": 35183,
+      "duration": 1012,
+      "text": "We've ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 36475,
+      "duration": 259,
+      "text": "come ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 36734,
+      "duration": 258,
+      "text": "too ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 36992,
+      "duration": 1142,
+      "text": "far",
+      "isLineEnding": 1
+    },
+    {
+      "time": 38522,
+      "duration": 259,
+      "text": "To ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 38781,
+      "duration": 259,
+      "text": "give ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 39040,
+      "duration": 1163,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 40591,
+      "duration": 258,
+      "text": "who ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 40849,
+      "duration": 259,
+      "text": "we ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 41108,
+      "duration": 1292,
+      "text": "are",
+      "isLineEnding": 1
+    },
+    {
+      "time": 43111,
+      "duration": 258,
+      "text": "So ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 43369,
+      "duration": 1099,
+      "text": "let's ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 44727,
+      "duration": 258,
+      "text": "raise ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 44985,
+      "duration": 259,
+      "text": "the ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 45244,
+      "duration": 1164,
+      "text": "bar",
+      "isLineEnding": 1
+    },
+    {
+      "time": 46796,
+      "duration": 258,
+      "text": "And ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 47054,
+      "duration": 259,
+      "text": "our ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 47313,
+      "duration": 1163,
+      "text": "cups ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 48864,
+      "duration": 258,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 49122,
+      "duration": 259,
+      "text": "the ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 49381,
+      "duration": 1292,
+      "text": "stars",
+      "isLineEnding": 1
+    },
+    {
+      "time": 51966,
+      "duration": 129,
+      "text": "She's ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 52095,
+      "duration": 258,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 52353,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 52612,
+      "duration": 259,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 52871,
+      "duration": 129,
+      "text": "'til ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 53000,
+      "duration": 259,
+      "text": "the ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 53259,
+      "duration": 517,
+      "text": "sun",
+      "isLineEnding": 1
+    },
+    {
+      "time": 54035,
+      "duration": 129,
+      "text": "I'm ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 54164,
+      "duration": 258,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 54422,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 54681,
+      "duration": 258,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 54939,
+      "duration": 130,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 55069,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 55327,
+      "duration": 517,
+      "text": "some",
+      "isLineEnding": 1
+    },
+    {
+      "time": 56103,
+      "duration": 129,
+      "text": "She's ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 56232,
+      "duration": 258,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 56490,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 56749,
+      "duration": 258,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 57007,
+      "duration": 130,
+      "text": "for ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 57137,
+      "duration": 258,
+      "text": "good ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 57395,
+      "duration": 517,
+      "text": "fun",
+      "isLineEnding": 1
+    },
+    {
+      "time": 58171,
+      "duration": 129,
+      "text": "I'm ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 58300,
+      "duration": 258,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 58558,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 58817,
+      "duration": 258,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 59075,
+      "duration": 130,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 59205,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 59463,
+      "duration": 259,
+      "text": "luc",
+      "isLineEnding": 0
+    },
+    {
+      "time": 59722,
+      "duration": 259,
+      "text": "ky",
+      "isLineEnding": 1
+    },
+    {
+      "time": 60240,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 60369,
+      "duration": 258,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 60627,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 60886,
+      "duration": 258,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 61144,
+      "duration": 130,
+      "text": "'til ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 61274,
+      "duration": 258,
+      "text": "the ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 61532,
+      "duration": 517,
+      "text": "sun",
+      "isLineEnding": 1
+    },
+    {
+      "time": 62308,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 62437,
+      "duration": 258,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 62695,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 62954,
+      "duration": 258,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 63212,
+      "duration": 130,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 63342,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 63600,
+      "duration": 517,
+      "text": "some",
+      "isLineEnding": 1
+    },
+    {
+      "time": 64376,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 64505,
+      "duration": 258,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 64763,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 65022,
+      "duration": 258,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 65280,
+      "duration": 130,
+      "text": "for ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 65410,
+      "duration": 258,
+      "text": "good ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 65668,
+      "duration": 517,
+      "text": "fun",
+      "isLineEnding": 1
+    },
+    {
+      "time": 66444,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 66573,
+      "duration": 259,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 66832,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 67091,
+      "duration": 258,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 67349,
+      "duration": 130,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 67479,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 67737,
+      "duration": 259,
+      "text": "luc",
+      "isLineEnding": 0
+    },
+    {
+      "time": 67996,
+      "duration": 258,
+      "text": "ky",
+      "isLineEnding": 1
+    },
+    {
+      "time": 68513,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 68642,
+      "duration": 258,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 68900,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 69159,
+      "duration": 258,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 69417,
+      "duration": 130,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 69547,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 69805,
+      "duration": 259,
+      "text": "luc",
+      "isLineEnding": 0
+    },
+    {
+      "time": 70064,
+      "duration": 258,
+      "text": "ky",
+      "isLineEnding": 1
+    },
+    {
+      "time": 70581,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 70710,
+      "duration": 258,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 70968,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 71227,
+      "duration": 258,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 71485,
+      "duration": 130,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 71615,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 71873,
+      "duration": 259,
+      "text": "luc",
+      "isLineEnding": 0
+    },
+    {
+      "time": 72132,
+      "duration": 258,
+      "text": "ky",
+      "isLineEnding": 1
+    },
+    {
+      "time": 72649,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 72778,
+      "duration": 258,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 73036,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 73295,
+      "duration": 259,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 73554,
+      "duration": 129,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 73683,
+      "duration": 259,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 73942,
+      "duration": 259,
+      "text": "luc",
+      "isLineEnding": 0
+    },
+    {
+      "time": 74201,
+      "duration": 258,
+      "text": "ky",
+      "isLineEnding": 1
+    },
+    {
+      "time": 74718,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 74847,
+      "duration": 258,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 75105,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 75364,
+      "duration": 258,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 75622,
+      "duration": 130,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 75752,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 76010,
+      "duration": 259,
+      "text": "luc",
+      "isLineEnding": 0
+    },
+    {
+      "time": 76269,
+      "duration": 258,
+      "text": "ky",
+      "isLineEnding": 1
+    },
+    {
+      "time": 83529,
+      "duration": 259,
+      "text": "The ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 83788,
+      "duration": 172,
+      "text": "pre",
+      "isLineEnding": 0
+    },
+    {
+      "time": 83960,
+      "duration": 215,
+      "text": "sent ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 84175,
+      "duration": 259,
+      "text": "has ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 84434,
+      "duration": 258,
+      "text": "no ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 84692,
+      "duration": 237,
+      "text": "lim",
+      "isLineEnding": 0
+    },
+    {
+      "time": 84929,
+      "duration": 410,
+      "text": "it",
+      "isLineEnding": 1
+    },
+    {
+      "time": 87665,
+      "duration": 259,
+      "text": "Your ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 87924,
+      "duration": 367,
+      "text": "gift ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 88291,
+      "duration": 280,
+      "text": "keeps ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 88571,
+      "duration": 258,
+      "text": "on ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 88829,
+      "duration": 259,
+      "text": "giv",
+      "isLineEnding": 0
+    },
+    {
+      "time": 89088,
+      "duration": 388,
+      "text": "ing",
+      "isLineEnding": 1
+    },
+    {
+      "time": 92039,
+      "duration": 129,
+      "text": "What ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 92168,
+      "duration": 280,
+      "text": "is ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 92448,
+      "duration": 259,
+      "text": "this ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 92707,
+      "duration": 258,
+      "text": "I'm ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 92965,
+      "duration": 259,
+      "text": "fee",
+      "isLineEnding": 0
+    },
+    {
+      "time": 93224,
+      "duration": 754,
+      "text": "ling?",
+      "isLineEnding": 1
+    },
+    {
+      "time": 95939,
+      "duration": 259,
+      "text": "If you ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 96198,
+      "duration": 258,
+      "text": "want ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 96456,
+      "duration": 129,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 96585,
+      "duration": 259,
+      "text": "leave ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 96844,
+      "duration": 258,
+      "text": "I'm ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 97102,
+      "duration": 259,
+      "text": "with ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 97361,
+      "duration": 388,
+      "text": "it ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 99020,
+      "duration": 258,
+      "text": "ah ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 99278,
+      "duration": 495,
+      "text": "ah",
+      "isLineEnding": 1
+    },
+    {
+      "time": 101346,
+      "duration": 1013,
+      "text": "We've ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 102640,
+      "duration": 258,
+      "text": "come ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 102898,
+      "duration": 259,
+      "text": "too ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 103157,
+      "duration": 1141,
+      "text": "far",
+      "isLineEnding": 1
+    },
+    {
+      "time": 104686,
+      "duration": 258,
+      "text": "To ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 104944,
+      "duration": 259,
+      "text": "give ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 105203,
+      "duration": 1163,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 106754,
+      "duration": 258,
+      "text": "who ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 107012,
+      "duration": 259,
+      "text": "we ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 107271,
+      "duration": 1292,
+      "text": "are",
+      "isLineEnding": 1
+    },
+    {
+      "time": 109275,
+      "duration": 259,
+      "text": "So ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 109534,
+      "duration": 1098,
+      "text": "let's ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 110891,
+      "duration": 258,
+      "text": "raise ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 111149,
+      "duration": 259,
+      "text": "the ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 111408,
+      "duration": 1163,
+      "text": "bar",
+      "isLineEnding": 1
+    },
+    {
+      "time": 112959,
+      "duration": 258,
+      "text": "And ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 113217,
+      "duration": 259,
+      "text": "our ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 113476,
+      "duration": 1163,
+      "text": "cups ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 115027,
+      "duration": 258,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 115285,
+      "duration": 259,
+      "text": "the ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 115544,
+      "duration": 1293,
+      "text": "stars",
+      "isLineEnding": 1
+    },
+    {
+      "time": 118130,
+      "duration": 129,
+      "text": "She's ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 118259,
+      "duration": 259,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 118518,
+      "duration": 258,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 118776,
+      "duration": 259,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 119035,
+      "duration": 129,
+      "text": "'til ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 119164,
+      "duration": 258,
+      "text": "the ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 119422,
+      "duration": 517,
+      "text": "sun",
+      "isLineEnding": 1
+    },
+    {
+      "time": 120198,
+      "duration": 129,
+      "text": "I'm ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 120327,
+      "duration": 259,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 120586,
+      "duration": 258,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 120844,
+      "duration": 259,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 121103,
+      "duration": 129,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 121232,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 121490,
+      "duration": 517,
+      "text": "some",
+      "isLineEnding": 1
+    },
+    {
+      "time": 122266,
+      "duration": 129,
+      "text": "She's ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 122395,
+      "duration": 259,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 122654,
+      "duration": 258,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 122912,
+      "duration": 259,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 123171,
+      "duration": 129,
+      "text": "for ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 123300,
+      "duration": 259,
+      "text": "good ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 123559,
+      "duration": 517,
+      "text": "fun",
+      "isLineEnding": 1
+    },
+    {
+      "time": 124335,
+      "duration": 129,
+      "text": "I'm ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 124464,
+      "duration": 259,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 124723,
+      "duration": 258,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 124981,
+      "duration": 259,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 125240,
+      "duration": 129,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 125369,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 125627,
+      "duration": 259,
+      "text": "luc",
+      "isLineEnding": 0
+    },
+    {
+      "time": 125886,
+      "duration": 258,
+      "text": "ky",
+      "isLineEnding": 1
+    },
+    {
+      "time": 126403,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 126532,
+      "duration": 259,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 126791,
+      "duration": 258,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 127049,
+      "duration": 259,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 127308,
+      "duration": 129,
+      "text": "'til ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 127437,
+      "duration": 258,
+      "text": "the ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 127695,
+      "duration": 517,
+      "text": "sun",
+      "isLineEnding": 1
+    },
+    {
+      "time": 128471,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 128600,
+      "duration": 259,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 128859,
+      "duration": 258,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 129117,
+      "duration": 259,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 129376,
+      "duration": 129,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 129505,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 129763,
+      "duration": 518,
+      "text": "some",
+      "isLineEnding": 1
+    },
+    {
+      "time": 130540,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 130669,
+      "duration": 259,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 130928,
+      "duration": 258,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 131186,
+      "duration": 259,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 131445,
+      "duration": 129,
+      "text": "for ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 131574,
+      "duration": 258,
+      "text": "good ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 131832,
+      "duration": 517,
+      "text": "fun",
+      "isLineEnding": 1
+    },
+    {
+      "time": 132608,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 132737,
+      "duration": 259,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 132996,
+      "duration": 258,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 133254,
+      "duration": 259,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 133513,
+      "duration": 129,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 133642,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 133900,
+      "duration": 259,
+      "text": "luc",
+      "isLineEnding": 0
+    },
+    {
+      "time": 134159,
+      "duration": 258,
+      "text": "ky",
+      "isLineEnding": 1
+    },
+    {
+      "time": 134676,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 134805,
+      "duration": 259,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 135064,
+      "duration": 258,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 135322,
+      "duration": 259,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 135581,
+      "duration": 129,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 135710,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 135968,
+      "duration": 259,
+      "text": "luc",
+      "isLineEnding": 0
+    },
+    {
+      "time": 136227,
+      "duration": 258,
+      "text": "ky",
+      "isLineEnding": 1
+    },
+    {
+      "time": 136744,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 136873,
+      "duration": 259,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 137132,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 137391,
+      "duration": 259,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 137650,
+      "duration": 129,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 137779,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 138037,
+      "duration": 259,
+      "text": "luc",
+      "isLineEnding": 0
+    },
+    {
+      "time": 138296,
+      "duration": 258,
+      "text": "ky",
+      "isLineEnding": 1
+    },
+    {
+      "time": 138813,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 138942,
+      "duration": 259,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 139201,
+      "duration": 258,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 139459,
+      "duration": 259,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 139718,
+      "duration": 129,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 139847,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 140105,
+      "duration": 259,
+      "text": "luc",
+      "isLineEnding": 0
+    },
+    {
+      "time": 140364,
+      "duration": 258,
+      "text": "ky",
+      "isLineEnding": 1
+    },
+    {
+      "time": 140881,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 141010,
+      "duration": 259,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 141269,
+      "duration": 258,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 141527,
+      "duration": 259,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 141786,
+      "duration": 129,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 141915,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 142173,
+      "duration": 259,
+      "text": "luc",
+      "isLineEnding": 0
+    },
+    {
+      "time": 142432,
+      "duration": 258,
+      "text": "ky",
+      "isLineEnding": 1
+    },
+    {
+      "time": 142971,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 143100,
+      "duration": 258,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 143358,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 143617,
+      "duration": 258,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 143875,
+      "duration": 130,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 144005,
+      "duration": 258,
+      "text": "get",
+      "isLineEnding": 1
+    },
+    {
+      "time": 145040,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 145169,
+      "duration": 258,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 145427,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 145686,
+      "duration": 258,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 145944,
+      "duration": 130,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 146074,
+      "duration": 258,
+      "text": "get",
+      "isLineEnding": 1
+    },
+    {
+      "time": 147108,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 147237,
+      "duration": 258,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 147495,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 147754,
+      "duration": 258,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 148012,
+      "duration": 130,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 148142,
+      "duration": 258,
+      "text": "get",
+      "isLineEnding": 1
+    },
+    {
+      "time": 149176,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 149305,
+      "duration": 258,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 149563,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 149822,
+      "duration": 258,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 150080,
+      "duration": 130,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 150210,
+      "duration": 258,
+      "text": "get",
+      "isLineEnding": 1
+    },
+    {
+      "time": 151244,
+      "duration": 130,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 151374,
+      "duration": 258,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 151632,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 151891,
+      "duration": 258,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 152149,
+      "duration": 130,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 152279,
+      "duration": 258,
+      "text": "get",
+      "isLineEnding": 1
+    },
+    {
+      "time": 153313,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 153442,
+      "duration": 258,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 153700,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 153959,
+      "duration": 258,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 154217,
+      "duration": 130,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 154347,
+      "duration": 258,
+      "text": "get",
+      "isLineEnding": 1
+    },
+    {
+      "time": 155381,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 155510,
+      "duration": 258,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 155768,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 156027,
+      "duration": 258,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 156285,
+      "duration": 130,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 156415,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 156673,
+      "duration": 259,
+      "text": "fun",
+      "isLineEnding": 0
+    },
+    {
+      "time": 156932,
+      "duration": 258,
+      "text": "ky",
+      "isLineEnding": 1
+    },
+    {
+      "time": 157449,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 157578,
+      "duration": 258,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 157836,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 158095,
+      "duration": 259,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 158354,
+      "duration": 129,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 158483,
+      "duration": 259,
+      "text": "get",
+      "isLineEnding": 1
+    },
+    {
+      "time": 159518,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 159647,
+      "duration": 258,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 159905,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 160164,
+      "duration": 258,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 160422,
+      "duration": 130,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 160552,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 160810,
+      "duration": 259,
+      "text": "luc",
+      "isLineEnding": 0
+    },
+    {
+      "time": 161069,
+      "duration": 258,
+      "text": "ky",
+      "isLineEnding": 1
+    },
+    {
+      "time": 161586,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 161715,
+      "duration": 258,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 161973,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 162232,
+      "duration": 258,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 162490,
+      "duration": 130,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 162620,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 162878,
+      "duration": 259,
+      "text": "luc",
+      "isLineEnding": 0
+    },
+    {
+      "time": 163137,
+      "duration": 258,
+      "text": "ky",
+      "isLineEnding": 1
+    },
+    {
+      "time": 163654,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 163783,
+      "duration": 258,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 164041,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 164300,
+      "duration": 258,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 164558,
+      "duration": 130,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 164688,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 164946,
+      "duration": 259,
+      "text": "luc",
+      "isLineEnding": 0
+    },
+    {
+      "time": 165205,
+      "duration": 259,
+      "text": "ky",
+      "isLineEnding": 1
+    },
+    {
+      "time": 165723,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 165852,
+      "duration": 258,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 166110,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 166369,
+      "duration": 258,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 166627,
+      "duration": 130,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 166757,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 167015,
+      "duration": 259,
+      "text": "luc",
+      "isLineEnding": 0
+    },
+    {
+      "time": 167274,
+      "duration": 258,
+      "text": "ky",
+      "isLineEnding": 1
+    },
+    {
+      "time": 167791,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 167920,
+      "duration": 258,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 168178,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 168437,
+      "duration": 258,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 168695,
+      "duration": 130,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 168825,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 169083,
+      "duration": 259,
+      "text": "luc",
+      "isLineEnding": 0
+    },
+    {
+      "time": 169342,
+      "duration": 258,
+      "text": "ky",
+      "isLineEnding": 1
+    },
+    {
+      "time": 169859,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 169988,
+      "duration": 258,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 170246,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 170505,
+      "duration": 258,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 170763,
+      "duration": 130,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 170893,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 171151,
+      "duration": 259,
+      "text": "luc",
+      "isLineEnding": 0
+    },
+    {
+      "time": 171410,
+      "duration": 258,
+      "text": "ky",
+      "isLineEnding": 1
+    },
+    {
+      "time": 171927,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 172056,
+      "duration": 259,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 172315,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 172574,
+      "duration": 258,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 172832,
+      "duration": 130,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 172962,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 173220,
+      "duration": 259,
+      "text": "luc",
+      "isLineEnding": 0
+    },
+    {
+      "time": 173479,
+      "duration": 258,
+      "text": "ky",
+      "isLineEnding": 1
+    },
+    {
+      "time": 173996,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 174125,
+      "duration": 258,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 174383,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 174642,
+      "duration": 258,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 174900,
+      "duration": 130,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 175030,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 175288,
+      "duration": 259,
+      "text": "luc",
+      "isLineEnding": 0
+    },
+    {
+      "time": 175547,
+      "duration": 258,
+      "text": "ky",
+      "isLineEnding": 1
+    },
+    {
+      "time": 175805,
+      "duration": 1012,
+      "text": "We've ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 177098,
+      "duration": 258,
+      "text": "come ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 177356,
+      "duration": 259,
+      "text": "too ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 177615,
+      "duration": 1141,
+      "text": "far",
+      "isLineEnding": 1
+    },
+    {
+      "time": 179144,
+      "duration": 258,
+      "text": "To ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 179402,
+      "duration": 259,
+      "text": "give ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 179661,
+      "duration": 1164,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 181213,
+      "duration": 258,
+      "text": "who ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 181471,
+      "duration": 259,
+      "text": "we ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 181730,
+      "duration": 1292,
+      "text": "are",
+      "isLineEnding": 1
+    },
+    {
+      "time": 183733,
+      "duration": 259,
+      "text": "So ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 183992,
+      "duration": 1098,
+      "text": "let's ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 185349,
+      "duration": 258,
+      "text": "raise ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 185607,
+      "duration": 259,
+      "text": "the ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 185866,
+      "duration": 1164,
+      "text": "bar",
+      "isLineEnding": 1
+    },
+    {
+      "time": 187418,
+      "duration": 258,
+      "text": "And ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 187676,
+      "duration": 259,
+      "text": "our ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 187935,
+      "duration": 1163,
+      "text": "cups ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 189486,
+      "duration": 258,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 189744,
+      "duration": 259,
+      "text": "the ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 190003,
+      "duration": 1292,
+      "text": "stars",
+      "isLineEnding": 1
+    },
+    {
+      "time": 192588,
+      "duration": 129,
+      "text": "She's ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 192717,
+      "duration": 259,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 192976,
+      "duration": 258,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 193234,
+      "duration": 259,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 193493,
+      "duration": 129,
+      "text": "'til ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 193622,
+      "duration": 259,
+      "text": "the ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 193881,
+      "duration": 517,
+      "text": "sun",
+      "isLineEnding": 1
+    },
+    {
+      "time": 194657,
+      "duration": 129,
+      "text": "I'm ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 194786,
+      "duration": 259,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 195045,
+      "duration": 258,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 195303,
+      "duration": 259,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 195562,
+      "duration": 129,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 195691,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 195949,
+      "duration": 517,
+      "text": "some",
+      "isLineEnding": 1
+    },
+    {
+      "time": 196725,
+      "duration": 129,
+      "text": "She's ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 196854,
+      "duration": 259,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 197113,
+      "duration": 258,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 197371,
+      "duration": 259,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 197630,
+      "duration": 129,
+      "text": "for ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 197759,
+      "duration": 258,
+      "text": "good ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 198017,
+      "duration": 517,
+      "text": "fun",
+      "isLineEnding": 1
+    },
+    {
+      "time": 198793,
+      "duration": 129,
+      "text": "I'm ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 198922,
+      "duration": 259,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 199181,
+      "duration": 258,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 199439,
+      "duration": 259,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 199698,
+      "duration": 129,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 199827,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 200085,
+      "duration": 259,
+      "text": "luc",
+      "isLineEnding": 0
+    },
+    {
+      "time": 200344,
+      "duration": 259,
+      "text": "ky",
+      "isLineEnding": 1
+    },
+    {
+      "time": 200862,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 200991,
+      "duration": 259,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 201250,
+      "duration": 258,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 201508,
+      "duration": 259,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 201767,
+      "duration": 129,
+      "text": "'til ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 201896,
+      "duration": 258,
+      "text": "the ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 202154,
+      "duration": 517,
+      "text": "sun",
+      "isLineEnding": 1
+    },
+    {
+      "time": 202930,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 203059,
+      "duration": 259,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 203318,
+      "duration": 258,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 203576,
+      "duration": 259,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 203835,
+      "duration": 129,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 203964,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 204222,
+      "duration": 517,
+      "text": "some",
+      "isLineEnding": 1
+    },
+    {
+      "time": 204998,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 205127,
+      "duration": 259,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 205386,
+      "duration": 258,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 205644,
+      "duration": 259,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 205903,
+      "duration": 129,
+      "text": "for ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 206032,
+      "duration": 258,
+      "text": "good ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 206290,
+      "duration": 517,
+      "text": "fun",
+      "isLineEnding": 1
+    },
+    {
+      "time": 207066,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 207195,
+      "duration": 259,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 207454,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 207713,
+      "duration": 259,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 207972,
+      "duration": 129,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 208101,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 208359,
+      "duration": 259,
+      "text": "luc",
+      "isLineEnding": 0
+    },
+    {
+      "time": 208618,
+      "duration": 258,
+      "text": "ky",
+      "isLineEnding": 1
+    },
+    {
+      "time": 209135,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 209264,
+      "duration": 259,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 209523,
+      "duration": 258,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 209781,
+      "duration": 259,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 210040,
+      "duration": 129,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 210169,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 210427,
+      "duration": 259,
+      "text": "luc",
+      "isLineEnding": 0
+    },
+    {
+      "time": 210686,
+      "duration": 258,
+      "text": "ky",
+      "isLineEnding": 1
+    },
+    {
+      "time": 211203,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 211332,
+      "duration": 259,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 211591,
+      "duration": 258,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 211849,
+      "duration": 259,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 212108,
+      "duration": 129,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 212237,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 212495,
+      "duration": 259,
+      "text": "luc",
+      "isLineEnding": 0
+    },
+    {
+      "time": 212754,
+      "duration": 258,
+      "text": "ky",
+      "isLineEnding": 1
+    },
+    {
+      "time": 213271,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 213400,
+      "duration": 259,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 213659,
+      "duration": 258,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 213917,
+      "duration": 259,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 214176,
+      "duration": 129,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 214305,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 214563,
+      "duration": 259,
+      "text": "luc",
+      "isLineEnding": 0
+    },
+    {
+      "time": 214822,
+      "duration": 259,
+      "text": "ky",
+      "isLineEnding": 1
+    },
+    {
+      "time": 215340,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 215469,
+      "duration": 259,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 215728,
+      "duration": 258,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 215986,
+      "duration": 259,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 216245,
+      "duration": 129,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 216374,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 216632,
+      "duration": 259,
+      "text": "luc",
+      "isLineEnding": 0
+    },
+    {
+      "time": 216891,
+      "duration": 258,
+      "text": "ky",
+      "isLineEnding": 1
+    },
+    {
+      "time": 217430,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 217559,
+      "duration": 258,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 217817,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 218076,
+      "duration": 258,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 218334,
+      "duration": 130,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 218464,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 218722,
+      "duration": 259,
+      "text": "luc",
+      "isLineEnding": 0
+    },
+    {
+      "time": 218981,
+      "duration": 258,
+      "text": "ky",
+      "isLineEnding": 1
+    },
+    {
+      "time": 219498,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 219627,
+      "duration": 258,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 219885,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 220144,
+      "duration": 258,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 220402,
+      "duration": 130,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 220532,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 220790,
+      "duration": 259,
+      "text": "luc",
+      "isLineEnding": 0
+    },
+    {
+      "time": 221049,
+      "duration": 258,
+      "text": "ky",
+      "isLineEnding": 1
+    },
+    {
+      "time": 221566,
+      "duration": 130,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 221696,
+      "duration": 258,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 221954,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 222213,
+      "duration": 258,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 222471,
+      "duration": 130,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 222601,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 222859,
+      "duration": 259,
+      "text": "luc",
+      "isLineEnding": 0
+    },
+    {
+      "time": 223118,
+      "duration": 258,
+      "text": "ky",
+      "isLineEnding": 1
+    },
+    {
+      "time": 223635,
+      "duration": 129,
+      "text": "We're ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 223764,
+      "duration": 258,
+      "text": "up ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 224022,
+      "duration": 259,
+      "text": "all ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 224281,
+      "duration": 258,
+      "text": "night ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 224539,
+      "duration": 130,
+      "text": "to ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 224669,
+      "duration": 258,
+      "text": "get ",
+      "isLineEnding": 0
+    },
+    {
+      "time": 224927,
+      "duration": 259,
+      "text": "luc",
+      "isLineEnding": 0
+    },
+    {
+      "time": 225186,
+      "duration": 258,
+      "text": "ky",
+      "isLineEnding": 1
+    }
+  ]
+})

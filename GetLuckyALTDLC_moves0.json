@@ -1,0 +1,2048 @@
+[
+  {
+    "time": 2973,
+    "duration": 776,
+    "name": "getluckyaltdlc_snapright"
+  },
+  {
+    "time": 3361,
+    "duration": 518,
+    "name": "getluckyaltdlc_snap"
+  },
+  {
+    "time": 4008,
+    "duration": 775,
+    "name": "getluckyaltdlc_snapleft"
+  },
+  {
+    "time": 5106,
+    "duration": 776,
+    "name": "getluckyaltdlc_snapright"
+  },
+  {
+    "time": 5430,
+    "duration": 517,
+    "name": "getluckyaltdlc_snap"
+  },
+  {
+    "time": 6076,
+    "duration": 775,
+    "name": "getluckyaltdlc_snapleft"
+  },
+  {
+    "time": 7110,
+    "duration": 775,
+    "name": "getluckyaltdlc_snapright"
+  },
+  {
+    "time": 7498,
+    "duration": 517,
+    "name": "getluckyaltdlc_snap"
+  },
+  {
+    "time": 8079,
+    "duration": 776,
+    "name": "getluckyaltdlc_snapleft"
+  },
+  {
+    "time": 9178,
+    "duration": 775,
+    "name": "getluckyaltdlc_snapright_end"
+  },
+  {
+    "time": 9566,
+    "duration": 517,
+    "name": "getluckyaltdlc_snap"
+  },
+  {
+    "time": 9953,
+    "duration": 1035,
+    "name": "getluckyaltdlc_rowing"
+  },
+  {
+    "time": 10083,
+    "duration": 517,
+    "name": "getluckyaltdlc_roll"
+  },
+  {
+    "time": 10600,
+    "duration": 518,
+    "name": "getluckyaltdlc_roll"
+  },
+  {
+    "time": 10988,
+    "duration": 1034,
+    "name": "getluckyaltdlc_rowing_r_end"
+  },
+  {
+    "time": 11118,
+    "duration": 517,
+    "name": "getluckyaltdlc_roll"
+  },
+  {
+    "time": 11635,
+    "duration": 517,
+    "name": "getluckyaltdlc_roll"
+  },
+  {
+    "time": 12022,
+    "duration": 1551,
+    "name": "getluckyaltdlc_magicspread"
+  },
+  {
+    "time": 12152,
+    "duration": 1034,
+    "name": "getluckyaltdlc_magicopen"
+  },
+  {
+    "time": 14090,
+    "duration": 1034,
+    "name": "getluckyaltdlc_rowing_left"
+  },
+  {
+    "time": 14220,
+    "duration": 517,
+    "name": "getluckyaltdlc_roll"
+  },
+  {
+    "time": 14737,
+    "duration": 517,
+    "name": "getluckyaltdlc_roll"
+  },
+  {
+    "time": 15124,
+    "duration": 1034,
+    "name": "getluckyaltdlc_rowing_l_end"
+  },
+  {
+    "time": 15254,
+    "duration": 517,
+    "name": "getluckyaltdlc_roll"
+  },
+  {
+    "time": 15771,
+    "duration": 517,
+    "name": "getluckyaltdlc_roll"
+  },
+  {
+    "time": 16158,
+    "duration": 1552,
+    "name": "getluckyaltdlc_magicspread_1"
+  },
+  {
+    "time": 16288,
+    "duration": 1034,
+    "name": "getluckyaltdlc_magicopen"
+  },
+  {
+    "time": 18227,
+    "duration": 1034,
+    "name": "getluckyaltdlc_drumstart"
+  },
+  {
+    "time": 18357,
+    "duration": 1034,
+    "name": "getluckyaltdlc_whip"
+  },
+  {
+    "time": 19261,
+    "duration": 1034,
+    "name": "getluckyaltdlc_drum"
+  },
+  {
+    "time": 19391,
+    "duration": 1034,
+    "name": "getluckyaltdlc_whip"
+  },
+  {
+    "time": 20295,
+    "duration": 1034,
+    "name": "getluckyaltdlc_drum"
+  },
+  {
+    "time": 20425,
+    "duration": 1034,
+    "name": "getluckyaltdlc_whip"
+  },
+  {
+    "time": 21329,
+    "duration": 1034,
+    "name": "getluckyaltdlc_drum_end"
+  },
+  {
+    "time": 21459,
+    "duration": 1034,
+    "name": "getluckyaltdlc_whip"
+  },
+  {
+    "time": 22363,
+    "duration": 1034,
+    "name": "getluckyaltdlc_guitar"
+  },
+  {
+    "time": 22493,
+    "duration": 1551,
+    "name": "getluckyaltdlc_guitar"
+  },
+  {
+    "time": 23397,
+    "duration": 1035,
+    "name": "getluckyaltdlc_guitar_1"
+  },
+  {
+    "time": 24432,
+    "duration": 1034,
+    "name": "getluckyaltdlc_lazydruml"
+  },
+  {
+    "time": 24561,
+    "duration": 1035,
+    "name": "getluckyaltdlc_doublesbam"
+  },
+  {
+    "time": 25466,
+    "duration": 1034,
+    "name": "getluckyaltdlc_lazydrumr"
+  },
+  {
+    "time": 25596,
+    "duration": 1034,
+    "name": "getluckyaltdlc_doublesbam"
+  },
+  {
+    "time": 26500,
+    "duration": 1034,
+    "name": "getluckyaltdlc_drum_strt1"
+  },
+  {
+    "time": 26630,
+    "duration": 1034,
+    "name": "getluckyaltdlc_whip"
+  },
+  {
+    "time": 27534,
+    "duration": 1034,
+    "name": "getluckyaltdlc_drum"
+  },
+  {
+    "time": 27664,
+    "duration": 1034,
+    "name": "getluckyaltdlc_whip"
+  },
+  {
+    "time": 28568,
+    "duration": 1034,
+    "name": "getluckyaltdlc_drum"
+  },
+  {
+    "time": 28698,
+    "duration": 1034,
+    "name": "getluckyaltdlc_whip"
+  },
+  {
+    "time": 29602,
+    "duration": 1034,
+    "name": "getluckyaltdlc_drum_end"
+  },
+  {
+    "time": 29732,
+    "duration": 1034,
+    "name": "getluckyaltdlc_whip"
+  },
+  {
+    "time": 30636,
+    "duration": 1035,
+    "name": "getluckyaltdlc_guitar"
+  },
+  {
+    "time": 30766,
+    "duration": 1552,
+    "name": "getluckyaltdlc_guitar"
+  },
+  {
+    "time": 31671,
+    "duration": 905,
+    "name": "getluckyaltdlc_guitar_end"
+  },
+  {
+    "time": 32576,
+    "duration": 776,
+    "name": "getluckyaltdlc_fastspin"
+  },
+  {
+    "time": 32576,
+    "duration": 776,
+    "name": "getluckyaltdlc_spin"
+  },
+  {
+    "time": 34644,
+    "duration": 1034,
+    "name": "getluckyaltdlc_dandruffrl"
+  },
+  {
+    "time": 34903,
+    "duration": 517,
+    "name": "getluckyaltdlc_wipe"
+  },
+  {
+    "time": 35678,
+    "duration": 1163,
+    "name": "getluckyaltdlc_dandruffrdouble"
+  },
+  {
+    "time": 35937,
+    "duration": 517,
+    "name": "getluckyaltdlc_wipe"
+  },
+  {
+    "time": 36454,
+    "duration": 517,
+    "name": "getluckyaltdlc_wipe"
+  },
+  {
+    "time": 36841,
+    "duration": 1034,
+    "name": "getluckyaltdlc_dandrufflr"
+  },
+  {
+    "time": 37488,
+    "duration": 517,
+    "name": "getluckyaltdlc_wipe"
+  },
+  {
+    "time": 37875,
+    "duration": 1165,
+    "name": "getluckyaltdlc_dandruffldouble"
+  },
+  {
+    "time": 39040,
+    "duration": 1034,
+    "name": "getluckyaltdlc_stylishright"
+  },
+  {
+    "time": 39040,
+    "duration": 1034,
+    "name": "getluckyaltdlc_giveup"
+  },
+  {
+    "time": 40074,
+    "duration": 904,
+    "name": "getluckyaltdlc_mjpose"
+  },
+  {
+    "time": 40332,
+    "duration": 776,
+    "name": "getluckyaltdlc_micheal"
+  },
+  {
+    "time": 40978,
+    "duration": 1551,
+    "name": "getluckyaltdlc_magicfront"
+  },
+  {
+    "time": 41366,
+    "duration": 1293,
+    "name": "getluckyaltdlc_travoltaleft"
+  },
+  {
+    "time": 42917,
+    "duration": 1034,
+    "name": "getluckyaltdlc_dandruffrl"
+  },
+  {
+    "time": 43176,
+    "duration": 517,
+    "name": "getluckyaltdlc_wipe"
+  },
+  {
+    "time": 43951,
+    "duration": 1163,
+    "name": "getluckyaltdlc_dandruffrdouble"
+  },
+  {
+    "time": 44210,
+    "duration": 517,
+    "name": "getluckyaltdlc_wipe"
+  },
+  {
+    "time": 44727,
+    "duration": 517,
+    "name": "getluckyaltdlc_wipe"
+  },
+  {
+    "time": 45114,
+    "duration": 1035,
+    "name": "getluckyaltdlc_dandrufflr"
+  },
+  {
+    "time": 45761,
+    "duration": 518,
+    "name": "getluckyaltdlc_wipe"
+  },
+  {
+    "time": 46149,
+    "duration": 1164,
+    "name": "getluckyaltdlc_dandruffldouble"
+  },
+  {
+    "time": 47313,
+    "duration": 1034,
+    "name": "getluckyaltdlc_stylishright"
+  },
+  {
+    "time": 47313,
+    "duration": 1034,
+    "name": "getluckyaltdlc_giveup"
+  },
+  {
+    "time": 48347,
+    "duration": 904,
+    "name": "getluckyaltdlc_mjpose",
+    "goldMove": 1
+  },
+  {
+    "time": 48605,
+    "duration": 776,
+    "name": "getluckyaltdlc_micheal",
+    "goldMove": 1
+  },
+  {
+    "time": 49251,
+    "duration": 1551,
+    "name": "getluckyaltdlc_magicfront"
+  },
+  {
+    "time": 49639,
+    "duration": 1293,
+    "name": "getluckyaltdlc_travoltaleft"
+  },
+  {
+    "time": 51319,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydancefront"
+  },
+  {
+    "time": 51449,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydance"
+  },
+  {
+    "time": 52353,
+    "duration": 1035,
+    "name": "getluckyaltdlc_happydanceback"
+  },
+  {
+    "time": 52483,
+    "duration": 1035,
+    "name": "getluckyaltdlc_happydance"
+  },
+  {
+    "time": 53388,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydancefront_1"
+  },
+  {
+    "time": 53518,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydance"
+  },
+  {
+    "time": 54422,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydanceback"
+  },
+  {
+    "time": 54552,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydance"
+  },
+  {
+    "time": 55456,
+    "duration": 1034,
+    "name": "getluckyaltdlc_roll_strt"
+  },
+  {
+    "time": 55586,
+    "duration": 1034,
+    "name": "getluckyaltdlc_updownroll"
+  },
+  {
+    "time": 56490,
+    "duration": 1034,
+    "name": "getluckyaltdlc_roll_end"
+  },
+  {
+    "time": 56620,
+    "duration": 1034,
+    "name": "getluckyaltdlc_updownroll"
+  },
+  {
+    "time": 57524,
+    "duration": 1422,
+    "name": "getluckyaltdlc_getlucky"
+  },
+  {
+    "time": 57654,
+    "duration": 1034,
+    "name": "getluckyaltdlc_prepareget"
+  },
+  {
+    "time": 58688,
+    "duration": 517,
+    "name": "getluckyaltdlc_getlucky"
+  },
+  {
+    "time": 59593,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydancefront"
+  },
+  {
+    "time": 59722,
+    "duration": 1035,
+    "name": "getluckyaltdlc_happydance"
+  },
+  {
+    "time": 60627,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydanceback"
+  },
+  {
+    "time": 60757,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydance"
+  },
+  {
+    "time": 61661,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydancefront_1"
+  },
+  {
+    "time": 61791,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydance"
+  },
+  {
+    "time": 62695,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydanceback"
+  },
+  {
+    "time": 62825,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydance"
+  },
+  {
+    "time": 63729,
+    "duration": 1034,
+    "name": "getluckyaltdlc_roll_strt"
+  },
+  {
+    "time": 63859,
+    "duration": 1034,
+    "name": "getluckyaltdlc_updownroll"
+  },
+  {
+    "time": 64763,
+    "duration": 1034,
+    "name": "getluckyaltdlc_roll_end"
+  },
+  {
+    "time": 64893,
+    "duration": 1034,
+    "name": "getluckyaltdlc_updownroll"
+  },
+  {
+    "time": 65797,
+    "duration": 1423,
+    "name": "getluckyaltdlc_getlucky"
+  },
+  {
+    "time": 65927,
+    "duration": 1034,
+    "name": "getluckyaltdlc_prepareget"
+  },
+  {
+    "time": 66961,
+    "duration": 518,
+    "name": "getluckyaltdlc_getlucky"
+  },
+  {
+    "time": 67737,
+    "duration": 1034,
+    "name": "getluckyaltdlc_prepareget_1"
+  },
+  {
+    "time": 67996,
+    "duration": 1034,
+    "name": "getluckyaltdlc_prepareget"
+  },
+  {
+    "time": 68771,
+    "duration": 1034,
+    "name": "getluckyaltdlc_getlucky_2"
+  },
+  {
+    "time": 69030,
+    "duration": 517,
+    "name": "getluckyaltdlc_getlucky"
+  },
+  {
+    "time": 69805,
+    "duration": 1034,
+    "name": "getluckyaltdlc_getlucky_1"
+  },
+  {
+    "time": 70064,
+    "duration": 1034,
+    "name": "getluckyaltdlc_prepareget"
+  },
+  {
+    "time": 70839,
+    "duration": 1034,
+    "name": "getluckyaltdlc_getlucky_mj_2"
+  },
+  {
+    "time": 71098,
+    "duration": 517,
+    "name": "getluckyaltdlc_getlucky"
+  },
+  {
+    "time": 71873,
+    "duration": 1034,
+    "name": "getluckyaltdlc_prepareget_2"
+  },
+  {
+    "time": 72132,
+    "duration": 1034,
+    "name": "getluckyaltdlc_prepareget"
+  },
+  {
+    "time": 72907,
+    "duration": 1035,
+    "name": "getluckyaltdlc_getlucky_mj_1"
+  },
+  {
+    "time": 73166,
+    "duration": 517,
+    "name": "getluckyaltdlc_getlucky"
+  },
+  {
+    "time": 73942,
+    "duration": 1034,
+    "name": "getluckyaltdlc_getlucky_1"
+  },
+  {
+    "time": 74201,
+    "duration": 1034,
+    "name": "getluckyaltdlc_prepareget"
+  },
+  {
+    "time": 74976,
+    "duration": 1034,
+    "name": "getluckyaltdlc_getlucky_mj_2"
+  },
+  {
+    "time": 75235,
+    "duration": 517,
+    "name": "getluckyaltdlc_getlucky"
+  },
+  {
+    "time": 76010,
+    "duration": 1163,
+    "name": "getluckyaltdlc_rowing_strt"
+  },
+  {
+    "time": 76269,
+    "duration": 517,
+    "name": "getluckyaltdlc_roll"
+  },
+  {
+    "time": 76786,
+    "duration": 517,
+    "name": "getluckyaltdlc_roll"
+  },
+  {
+    "time": 77173,
+    "duration": 1034,
+    "name": "getluckyaltdlc_rowing_r_end"
+  },
+  {
+    "time": 77303,
+    "duration": 517,
+    "name": "getluckyaltdlc_roll"
+  },
+  {
+    "time": 77820,
+    "duration": 517,
+    "name": "getluckyaltdlc_roll"
+  },
+  {
+    "time": 78207,
+    "duration": 1551,
+    "name": "getluckyaltdlc_magicspread"
+  },
+  {
+    "time": 78337,
+    "duration": 1034,
+    "name": "getluckyaltdlc_magicopen"
+  },
+  {
+    "time": 80275,
+    "duration": 1035,
+    "name": "getluckyaltdlc_rowing_left"
+  },
+  {
+    "time": 80405,
+    "duration": 517,
+    "name": "getluckyaltdlc_roll"
+  },
+  {
+    "time": 80922,
+    "duration": 518,
+    "name": "getluckyaltdlc_roll"
+  },
+  {
+    "time": 81310,
+    "duration": 1034,
+    "name": "getluckyaltdlc_rowing_l_end"
+  },
+  {
+    "time": 81440,
+    "duration": 517,
+    "name": "getluckyaltdlc_roll"
+  },
+  {
+    "time": 81957,
+    "duration": 517,
+    "name": "getluckyaltdlc_roll"
+  },
+  {
+    "time": 82344,
+    "duration": 1551,
+    "name": "getluckyaltdlc_magicspread_1"
+  },
+  {
+    "time": 82474,
+    "duration": 1034,
+    "name": "getluckyaltdlc_magicopen"
+  },
+  {
+    "time": 84412,
+    "duration": 1034,
+    "name": "getluckyaltdlc_drumstart"
+  },
+  {
+    "time": 84542,
+    "duration": 1034,
+    "name": "getluckyaltdlc_whip"
+  },
+  {
+    "time": 85446,
+    "duration": 1034,
+    "name": "getluckyaltdlc_drum"
+  },
+  {
+    "time": 85576,
+    "duration": 1034,
+    "name": "getluckyaltdlc_whip"
+  },
+  {
+    "time": 86480,
+    "duration": 1034,
+    "name": "getluckyaltdlc_drum"
+  },
+  {
+    "time": 86610,
+    "duration": 1034,
+    "name": "getluckyaltdlc_whip"
+  },
+  {
+    "time": 87514,
+    "duration": 1035,
+    "name": "getluckyaltdlc_drum_end"
+  },
+  {
+    "time": 87644,
+    "duration": 1035,
+    "name": "getluckyaltdlc_whip"
+  },
+  {
+    "time": 88549,
+    "duration": 1034,
+    "name": "getluckyaltdlc_guitar"
+  },
+  {
+    "time": 88679,
+    "duration": 1551,
+    "name": "getluckyaltdlc_guitar"
+  },
+  {
+    "time": 89583,
+    "duration": 1034,
+    "name": "getluckyaltdlc_guitar_1"
+  },
+  {
+    "time": 90617,
+    "duration": 1034,
+    "name": "getluckyaltdlc_lazydruml"
+  },
+  {
+    "time": 90747,
+    "duration": 1034,
+    "name": "getluckyaltdlc_doublesbam"
+  },
+  {
+    "time": 91651,
+    "duration": 1034,
+    "name": "getluckyaltdlc_lazydrumr"
+  },
+  {
+    "time": 91781,
+    "duration": 1034,
+    "name": "getluckyaltdlc_doublesbam"
+  },
+  {
+    "time": 92685,
+    "duration": 1034,
+    "name": "getluckyaltdlc_drum_strt1"
+  },
+  {
+    "time": 92815,
+    "duration": 1034,
+    "name": "getluckyaltdlc_whip"
+  },
+  {
+    "time": 93719,
+    "duration": 1035,
+    "name": "getluckyaltdlc_drum"
+  },
+  {
+    "time": 93849,
+    "duration": 1034,
+    "name": "getluckyaltdlc_whip"
+  },
+  {
+    "time": 94754,
+    "duration": 1034,
+    "name": "getluckyaltdlc_drum"
+  },
+  {
+    "time": 94883,
+    "duration": 1035,
+    "name": "getluckyaltdlc_whip"
+  },
+  {
+    "time": 95788,
+    "duration": 1034,
+    "name": "getluckyaltdlc_drum_end"
+  },
+  {
+    "time": 95918,
+    "duration": 1034,
+    "name": "getluckyaltdlc_whip"
+  },
+  {
+    "time": 96822,
+    "duration": 1034,
+    "name": "getluckyaltdlc_guitar"
+  },
+  {
+    "time": 96952,
+    "duration": 1551,
+    "name": "getluckyaltdlc_guitar"
+  },
+  {
+    "time": 97856,
+    "duration": 905,
+    "name": "getluckyaltdlc_guitar_end"
+  },
+  {
+    "time": 98761,
+    "duration": 776,
+    "name": "getluckyaltdlc_slide"
+  },
+  {
+    "time": 98761,
+    "duration": 1034,
+    "name": "getluckyaltdlc_ahaaa"
+  },
+  {
+    "time": 100829,
+    "duration": 1034,
+    "name": "getluckyaltdlc_dandruffrl"
+  },
+  {
+    "time": 101088,
+    "duration": 517,
+    "name": "getluckyaltdlc_wipe"
+  },
+  {
+    "time": 101863,
+    "duration": 1164,
+    "name": "getluckyaltdlc_dandruffrdouble"
+  },
+  {
+    "time": 102122,
+    "duration": 518,
+    "name": "getluckyaltdlc_wipe"
+  },
+  {
+    "time": 102640,
+    "duration": 517,
+    "name": "getluckyaltdlc_wipe"
+  },
+  {
+    "time": 103027,
+    "duration": 1034,
+    "name": "getluckyaltdlc_dandrufflr"
+  },
+  {
+    "time": 103674,
+    "duration": 517,
+    "name": "getluckyaltdlc_wipe"
+  },
+  {
+    "time": 104061,
+    "duration": 1164,
+    "name": "getluckyaltdlc_dandruffldouble"
+  },
+  {
+    "time": 105225,
+    "duration": 1034,
+    "name": "getluckyaltdlc_stylishright"
+  },
+  {
+    "time": 105225,
+    "duration": 1034,
+    "name": "getluckyaltdlc_giveup"
+  },
+  {
+    "time": 106259,
+    "duration": 904,
+    "name": "getluckyaltdlc_mjpose"
+  },
+  {
+    "time": 106517,
+    "duration": 776,
+    "name": "getluckyaltdlc_micheal"
+  },
+  {
+    "time": 107163,
+    "duration": 1552,
+    "name": "getluckyaltdlc_magicfront"
+  },
+  {
+    "time": 107551,
+    "duration": 1293,
+    "name": "getluckyaltdlc_travoltaleft"
+  },
+  {
+    "time": 109103,
+    "duration": 1034,
+    "name": "getluckyaltdlc_dandruffrl"
+  },
+  {
+    "time": 109362,
+    "duration": 517,
+    "name": "getluckyaltdlc_wipe"
+  },
+  {
+    "time": 110137,
+    "duration": 1163,
+    "name": "getluckyaltdlc_dandruffrdouble"
+  },
+  {
+    "time": 110396,
+    "duration": 517,
+    "name": "getluckyaltdlc_wipe"
+  },
+  {
+    "time": 110913,
+    "duration": 517,
+    "name": "getluckyaltdlc_wipe"
+  },
+  {
+    "time": 111300,
+    "duration": 1034,
+    "name": "getluckyaltdlc_dandrufflr"
+  },
+  {
+    "time": 111947,
+    "duration": 517,
+    "name": "getluckyaltdlc_wipe"
+  },
+  {
+    "time": 112334,
+    "duration": 1164,
+    "name": "getluckyaltdlc_dandruffldouble"
+  },
+  {
+    "time": 113498,
+    "duration": 1034,
+    "name": "getluckyaltdlc_stylishright"
+  },
+  {
+    "time": 113498,
+    "duration": 1034,
+    "name": "getluckyaltdlc_giveup"
+  },
+  {
+    "time": 114532,
+    "duration": 904,
+    "name": "getluckyaltdlc_mjpose",
+    "goldMove": 1
+  },
+  {
+    "time": 114790,
+    "duration": 776,
+    "name": "getluckyaltdlc_micheal",
+    "goldMove": 1
+  },
+  {
+    "time": 115436,
+    "duration": 1552,
+    "name": "getluckyaltdlc_magicfront"
+  },
+  {
+    "time": 115824,
+    "duration": 1294,
+    "name": "getluckyaltdlc_travoltaleft"
+  },
+  {
+    "time": 117505,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydancefront"
+  },
+  {
+    "time": 117635,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydance"
+  },
+  {
+    "time": 118539,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydanceback"
+  },
+  {
+    "time": 118669,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydance"
+  },
+  {
+    "time": 119573,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydancefront_1"
+  },
+  {
+    "time": 119703,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydance"
+  },
+  {
+    "time": 120607,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydanceback"
+  },
+  {
+    "time": 120737,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydance"
+  },
+  {
+    "time": 121641,
+    "duration": 1034,
+    "name": "getluckyaltdlc_roll_strt"
+  },
+  {
+    "time": 121771,
+    "duration": 1034,
+    "name": "getluckyaltdlc_updownroll"
+  },
+  {
+    "time": 122675,
+    "duration": 1035,
+    "name": "getluckyaltdlc_roll_end"
+  },
+  {
+    "time": 122805,
+    "duration": 1035,
+    "name": "getluckyaltdlc_updownroll"
+  },
+  {
+    "time": 123710,
+    "duration": 1422,
+    "name": "getluckyaltdlc_getlucky"
+  },
+  {
+    "time": 123840,
+    "duration": 1034,
+    "name": "getluckyaltdlc_prepareget"
+  },
+  {
+    "time": 124874,
+    "duration": 517,
+    "name": "getluckyaltdlc_getlucky"
+  },
+  {
+    "time": 125778,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydancefront"
+  },
+  {
+    "time": 125908,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydance"
+  },
+  {
+    "time": 126812,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydanceback"
+  },
+  {
+    "time": 126942,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydance"
+  },
+  {
+    "time": 127846,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydancefront_1"
+  },
+  {
+    "time": 127976,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydance"
+  },
+  {
+    "time": 128880,
+    "duration": 1035,
+    "name": "getluckyaltdlc_happydanceback"
+  },
+  {
+    "time": 129010,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydance"
+  },
+  {
+    "time": 129915,
+    "duration": 1034,
+    "name": "getluckyaltdlc_roll_strt"
+  },
+  {
+    "time": 130044,
+    "duration": 1035,
+    "name": "getluckyaltdlc_updownroll"
+  },
+  {
+    "time": 130949,
+    "duration": 1034,
+    "name": "getluckyaltdlc_roll_end"
+  },
+  {
+    "time": 131079,
+    "duration": 1034,
+    "name": "getluckyaltdlc_updownroll"
+  },
+  {
+    "time": 131983,
+    "duration": 1422,
+    "name": "getluckyaltdlc_getlucky"
+  },
+  {
+    "time": 132113,
+    "duration": 1034,
+    "name": "getluckyaltdlc_prepareget"
+  },
+  {
+    "time": 133147,
+    "duration": 517,
+    "name": "getluckyaltdlc_getlucky"
+  },
+  {
+    "time": 133922,
+    "duration": 1034,
+    "name": "getluckyaltdlc_prepareget_strt"
+  },
+  {
+    "time": 134181,
+    "duration": 1034,
+    "name": "getluckyaltdlc_prepareget"
+  },
+  {
+    "time": 134956,
+    "duration": 1034,
+    "name": "getluckyaltdlc_prepareget_end"
+  },
+  {
+    "time": 135215,
+    "duration": 1034,
+    "name": "getluckyaltdlc_prepareget"
+  },
+  {
+    "time": 135990,
+    "duration": 1034,
+    "name": "getluckyaltdlc_doubleelbow_strt"
+  },
+  {
+    "time": 136249,
+    "duration": 1034,
+    "name": "getluckyaltdlc_doubleelbow"
+  },
+  {
+    "time": 137024,
+    "duration": 1035,
+    "name": "getluckyaltdlc_doubleelbow_end"
+  },
+  {
+    "time": 137283,
+    "duration": 1035,
+    "name": "getluckyaltdlc_doubleelbow"
+  },
+  {
+    "time": 138059,
+    "duration": 1034,
+    "name": "getluckyaltdlc_prepareget_strt1"
+  },
+  {
+    "time": 138318,
+    "duration": 1034,
+    "name": "getluckyaltdlc_prepareget"
+  },
+  {
+    "time": 139093,
+    "duration": 1034,
+    "name": "getluckyaltdlc_prepareget_end"
+  },
+  {
+    "time": 139352,
+    "duration": 1034,
+    "name": "getluckyaltdlc_prepareget"
+  },
+  {
+    "time": 140127,
+    "duration": 1034,
+    "name": "getluckyaltdlc_doubleelbow_strt"
+  },
+  {
+    "time": 140386,
+    "duration": 1034,
+    "name": "getluckyaltdlc_doubleelbow"
+  },
+  {
+    "time": 141161,
+    "duration": 1034,
+    "name": "getluckyaltdlc_doubleelbow_end"
+  },
+  {
+    "time": 141420,
+    "duration": 1034,
+    "name": "getluckyaltdlc_doubleelbow"
+  },
+  {
+    "time": 142195,
+    "duration": 1034,
+    "name": "getluckyaltdlc_robotr"
+  },
+  {
+    "time": 142454,
+    "duration": 1034,
+    "name": "getluckyaltdlc_robot"
+  },
+  {
+    "time": 143229,
+    "duration": 1034,
+    "name": "getluckyaltdlc_robotl"
+  },
+  {
+    "time": 144263,
+    "duration": 1035,
+    "name": "getluckyaltdlc_roboaerol"
+  },
+  {
+    "time": 144522,
+    "duration": 1035,
+    "name": "getluckyaltdlc_robotup"
+  },
+  {
+    "time": 145298,
+    "duration": 1034,
+    "name": "getluckyaltdlc_roboaeror"
+  },
+  {
+    "time": 145557,
+    "duration": 1034,
+    "name": "getluckyaltdlc_robotdown"
+  },
+  {
+    "time": 146332,
+    "duration": 1034,
+    "name": "getluckyaltdlc_roboaeroback"
+  },
+  {
+    "time": 147366,
+    "duration": 1034,
+    "name": "getluckyaltdlc_robotround"
+  },
+  {
+    "time": 147366,
+    "duration": 1034,
+    "name": "getluckyaltdlc_robooutwards"
+  },
+  {
+    "time": 148400,
+    "duration": 1034,
+    "name": "getluckyaltdlc_armnear"
+  },
+  {
+    "time": 148659,
+    "duration": 775,
+    "name": "getluckyaltdlc_armnear"
+  },
+  {
+    "time": 149434,
+    "duration": 776,
+    "name": "getluckyaltdlc_armout"
+  },
+  {
+    "time": 149434,
+    "duration": 1034,
+    "name": "getluckyaltdlc_armout"
+  },
+  {
+    "time": 150468,
+    "duration": 1035,
+    "name": "getluckyaltdlc_robotwalkup"
+  },
+  {
+    "time": 150468,
+    "duration": 1035,
+    "name": "getluckyaltdlc_robotwalk_r"
+  },
+  {
+    "time": 151503,
+    "duration": 1034,
+    "name": "getluckyaltdlc_robotwalk_l"
+  },
+  {
+    "time": 151762,
+    "duration": 1034,
+    "name": "getluckyaltdlc_robotwalkdown"
+  },
+  {
+    "time": 152537,
+    "duration": 1034,
+    "name": "getluckyaltdlc_robot_search"
+  },
+  {
+    "time": 153571,
+    "duration": 1034,
+    "name": "getluckyaltdlc_robot_front"
+  },
+  {
+    "time": 153830,
+    "duration": 775,
+    "name": "getluckyaltdlc_backtofrontr"
+  },
+  {
+    "time": 154605,
+    "duration": 1034,
+    "name": "getluckyaltdlc_magicball"
+  },
+  {
+    "time": 154605,
+    "duration": 1034,
+    "name": "getluckyaltdlc_magicball"
+  },
+  {
+    "time": 156673,
+    "duration": 1034,
+    "name": "getluckyaltdlc_inversemagicball"
+  },
+  {
+    "time": 156673,
+    "duration": 1034,
+    "name": "getluckyaltdlc_magicball_1"
+  },
+  {
+    "time": 158742,
+    "duration": 1034,
+    "name": "getluckyaltdlc_robotwalkr_strt"
+  },
+  {
+    "time": 159776,
+    "duration": 1034,
+    "name": "getluckyaltdlc_robowalkl"
+  },
+  {
+    "time": 160035,
+    "duration": 1034,
+    "name": "getluckyaltdlc_robotwalkup"
+  },
+  {
+    "time": 160810,
+    "duration": 1034,
+    "name": "getluckyaltdlc_roboreachl"
+  },
+  {
+    "time": 161844,
+    "duration": 1034,
+    "name": "getluckyaltdlc_robofrontl"
+  },
+  {
+    "time": 162103,
+    "duration": 775,
+    "name": "getluckyaltdlc_backtofrontl"
+  },
+  {
+    "time": 162878,
+    "duration": 1034,
+    "name": "getluckyaltdlc_magicball"
+  },
+  {
+    "time": 162878,
+    "duration": 1034,
+    "name": "getluckyaltdlc_magicball"
+  },
+  {
+    "time": 164946,
+    "duration": 1035,
+    "name": "getluckyaltdlc_inversemagicball"
+  },
+  {
+    "time": 164946,
+    "duration": 1035,
+    "name": "getluckyaltdlc_magicball_1"
+  },
+  {
+    "time": 167015,
+    "duration": 1034,
+    "name": "getluckyaltdlc_robotr1"
+  },
+  {
+    "time": 167274,
+    "duration": 1034,
+    "name": "getluckyaltdlc_robot"
+  },
+  {
+    "time": 168049,
+    "duration": 1034,
+    "name": "getluckyaltdlc_robotl"
+  },
+  {
+    "time": 169083,
+    "duration": 1034,
+    "name": "getluckyaltdlc_roboaerol"
+  },
+  {
+    "time": 169342,
+    "duration": 1034,
+    "name": "getluckyaltdlc_robotup"
+  },
+  {
+    "time": 170117,
+    "duration": 1034,
+    "name": "getluckyaltdlc_roboaeror"
+  },
+  {
+    "time": 170376,
+    "duration": 1034,
+    "name": "getluckyaltdlc_robotdown"
+  },
+  {
+    "time": 171151,
+    "duration": 1034,
+    "name": "getluckyaltdlc_roboaeroback"
+  },
+  {
+    "time": 172185,
+    "duration": 1035,
+    "name": "getluckyaltdlc_robooutwards"
+  },
+  {
+    "time": 172444,
+    "duration": 1035,
+    "name": "getluckyaltdlc_robotround"
+  },
+  {
+    "time": 173220,
+    "duration": 1034,
+    "name": "getluckyaltdlc_armnear"
+  },
+  {
+    "time": 173479,
+    "duration": 775,
+    "name": "getluckyaltdlc_armnear"
+  },
+  {
+    "time": 174254,
+    "duration": 776,
+    "name": "getluckyaltdlc_armout"
+  },
+  {
+    "time": 174254,
+    "duration": 1034,
+    "name": "getluckyaltdlc_armout"
+  },
+  {
+    "time": 175288,
+    "duration": 1034,
+    "name": "getluckyaltdlc_dandruffl_strt"
+  },
+  {
+    "time": 175547,
+    "duration": 517,
+    "name": "getluckyaltdlc_wipe"
+  },
+  {
+    "time": 176322,
+    "duration": 1163,
+    "name": "getluckyaltdlc_dandruffrdouble"
+  },
+  {
+    "time": 176581,
+    "duration": 517,
+    "name": "getluckyaltdlc_wipe"
+  },
+  {
+    "time": 177098,
+    "duration": 517,
+    "name": "getluckyaltdlc_wipe"
+  },
+  {
+    "time": 177485,
+    "duration": 1034,
+    "name": "getluckyaltdlc_dandrufflr"
+  },
+  {
+    "time": 178132,
+    "duration": 517,
+    "name": "getluckyaltdlc_wipe"
+  },
+  {
+    "time": 178519,
+    "duration": 1164,
+    "name": "getluckyaltdlc_dandruffldouble"
+  },
+  {
+    "time": 179683,
+    "duration": 1035,
+    "name": "getluckyaltdlc_stylishright"
+  },
+  {
+    "time": 179683,
+    "duration": 1035,
+    "name": "getluckyaltdlc_giveup"
+  },
+  {
+    "time": 180718,
+    "duration": 775,
+    "name": "getluckyaltdlc_mjpose_fast"
+  },
+  {
+    "time": 180976,
+    "duration": 776,
+    "name": "getluckyaltdlc_doublemicheal"
+  },
+  {
+    "time": 181493,
+    "duration": 1551,
+    "name": "getluckyaltdlc_magicfront"
+  },
+  {
+    "time": 182010,
+    "duration": 1293,
+    "name": "getluckyaltdlc_travoltaleft"
+  },
+  {
+    "time": 183561,
+    "duration": 1034,
+    "name": "getluckyaltdlc_dandruffrl"
+  },
+  {
+    "time": 183820,
+    "duration": 517,
+    "name": "getluckyaltdlc_wipe"
+  },
+  {
+    "time": 184595,
+    "duration": 1163,
+    "name": "getluckyaltdlc_dandruffrdouble"
+  },
+  {
+    "time": 184854,
+    "duration": 517,
+    "name": "getluckyaltdlc_wipe"
+  },
+  {
+    "time": 185371,
+    "duration": 517,
+    "name": "getluckyaltdlc_wipe"
+  },
+  {
+    "time": 185758,
+    "duration": 1035,
+    "name": "getluckyaltdlc_dandrufflr"
+  },
+  {
+    "time": 186405,
+    "duration": 518,
+    "name": "getluckyaltdlc_wipe"
+  },
+  {
+    "time": 186793,
+    "duration": 1164,
+    "name": "getluckyaltdlc_dandruffldouble"
+  },
+  {
+    "time": 187957,
+    "duration": 1034,
+    "name": "getluckyaltdlc_stylishright"
+  },
+  {
+    "time": 187957,
+    "duration": 1034,
+    "name": "getluckyaltdlc_giveup"
+  },
+  {
+    "time": 188991,
+    "duration": 904,
+    "name": "getluckyaltdlc_mjpose",
+    "goldMove": 1
+  },
+  {
+    "time": 189249,
+    "duration": 776,
+    "name": "getluckyaltdlc_doublemicheal",
+    "goldMove": 1
+  },
+  {
+    "time": 189895,
+    "duration": 1551,
+    "name": "getluckyaltdlc_magicfront"
+  },
+  {
+    "time": 190283,
+    "duration": 1293,
+    "name": "getluckyaltdlc_travoltaleft"
+  },
+  {
+    "time": 191963,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydancefront"
+  },
+  {
+    "time": 192093,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydance"
+  },
+  {
+    "time": 192997,
+    "duration": 1035,
+    "name": "getluckyaltdlc_happydanceback"
+  },
+  {
+    "time": 193127,
+    "duration": 1035,
+    "name": "getluckyaltdlc_happydance"
+  },
+  {
+    "time": 194032,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydancefront_1"
+  },
+  {
+    "time": 194162,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydance"
+  },
+  {
+    "time": 195066,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydanceback"
+  },
+  {
+    "time": 195196,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydance"
+  },
+  {
+    "time": 196100,
+    "duration": 1034,
+    "name": "getluckyaltdlc_roll_strt"
+  },
+  {
+    "time": 196230,
+    "duration": 1034,
+    "name": "getluckyaltdlc_updownroll"
+  },
+  {
+    "time": 197134,
+    "duration": 1034,
+    "name": "getluckyaltdlc_roll_end"
+  },
+  {
+    "time": 197264,
+    "duration": 1034,
+    "name": "getluckyaltdlc_updownroll"
+  },
+  {
+    "time": 198168,
+    "duration": 1422,
+    "name": "getluckyaltdlc_getlucky"
+  },
+  {
+    "time": 198298,
+    "duration": 1034,
+    "name": "getluckyaltdlc_prepareget"
+  },
+  {
+    "time": 199332,
+    "duration": 517,
+    "name": "getluckyaltdlc_getlucky"
+  },
+  {
+    "time": 200237,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydancefront"
+  },
+  {
+    "time": 200366,
+    "duration": 1035,
+    "name": "getluckyaltdlc_happydance"
+  },
+  {
+    "time": 201271,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydanceback"
+  },
+  {
+    "time": 201401,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydance"
+  },
+  {
+    "time": 202305,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydancefront_1"
+  },
+  {
+    "time": 202435,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydance"
+  },
+  {
+    "time": 203339,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydanceback"
+  },
+  {
+    "time": 203469,
+    "duration": 1034,
+    "name": "getluckyaltdlc_happydance"
+  },
+  {
+    "time": 204373,
+    "duration": 1034,
+    "name": "getluckyaltdlc_roll_strt"
+  },
+  {
+    "time": 204503,
+    "duration": 1034,
+    "name": "getluckyaltdlc_updownroll"
+  },
+  {
+    "time": 205407,
+    "duration": 1034,
+    "name": "getluckyaltdlc_roll_end"
+  },
+  {
+    "time": 205537,
+    "duration": 1034,
+    "name": "getluckyaltdlc_updownroll"
+  },
+  {
+    "time": 206441,
+    "duration": 1423,
+    "name": "getluckyaltdlc_getlucky"
+  },
+  {
+    "time": 206571,
+    "duration": 1034,
+    "name": "getluckyaltdlc_prepareget"
+  },
+  {
+    "time": 207605,
+    "duration": 518,
+    "name": "getluckyaltdlc_getlucky"
+  },
+  {
+    "time": 208381,
+    "duration": 1034,
+    "name": "getluckyaltdlc_prepareget_1"
+  },
+  {
+    "time": 208640,
+    "duration": 1034,
+    "name": "getluckyaltdlc_prepareget"
+  },
+  {
+    "time": 209415,
+    "duration": 1034,
+    "name": "getluckyaltdlc_getlucky_2"
+  },
+  {
+    "time": 209674,
+    "duration": 517,
+    "name": "getluckyaltdlc_getlucky"
+  },
+  {
+    "time": 210449,
+    "duration": 1034,
+    "name": "getluckyaltdlc_getlucky_1"
+  },
+  {
+    "time": 210708,
+    "duration": 1034,
+    "name": "getluckyaltdlc_prepareget"
+  },
+  {
+    "time": 211483,
+    "duration": 1034,
+    "name": "getluckyaltdlc_getlucky_mj_2"
+  },
+  {
+    "time": 211742,
+    "duration": 517,
+    "name": "getluckyaltdlc_getlucky"
+  },
+  {
+    "time": 212517,
+    "duration": 1034,
+    "name": "getluckyaltdlc_prepareget_2"
+  },
+  {
+    "time": 212776,
+    "duration": 1034,
+    "name": "getluckyaltdlc_prepareget"
+  },
+  {
+    "time": 213551,
+    "duration": 1034,
+    "name": "getluckyaltdlc_getlucky_mj_1"
+  },
+  {
+    "time": 213810,
+    "duration": 517,
+    "name": "getluckyaltdlc_getlucky"
+  },
+  {
+    "time": 214585,
+    "duration": 1035,
+    "name": "getluckyaltdlc_getlucky_1"
+  },
+  {
+    "time": 214844,
+    "duration": 1035,
+    "name": "getluckyaltdlc_prepareget"
+  },
+  {
+    "time": 215620,
+    "duration": 1034,
+    "name": "getluckyaltdlc_getlucky_mj_2"
+  },
+  {
+    "time": 215879,
+    "duration": 517,
+    "name": "getluckyaltdlc_getlucky"
+  },
+  {
+    "time": 216654,
+    "duration": 1034,
+    "name": "getluckyaltdlc_crossdance"
+  },
+  {
+    "time": 216654,
+    "duration": 1034,
+    "name": "getluckyaltdlc_crossdance_l_strt"
+  },
+  {
+    "time": 217688,
+    "duration": 1034,
+    "name": "getluckyaltdlc_crossdance"
+  },
+  {
+    "time": 217688,
+    "duration": 1034,
+    "name": "getluckyaltdlc_crossdance_r"
+  },
+  {
+    "time": 218981,
+    "duration": 1551,
+    "name": "getluckyaltdlc_shakeround"
+  },
+  {
+    "time": 218981,
+    "duration": 1551,
+    "name": "getluckyaltdlc_goaway"
+  },
+  {
+    "time": 220790,
+    "duration": 1035,
+    "name": "getluckyaltdlc_crossdance"
+  },
+  {
+    "time": 220790,
+    "duration": 1035,
+    "name": "getluckyaltdlc_crossdance_l"
+  },
+  {
+    "time": 221825,
+    "duration": 1034,
+    "name": "getluckyaltdlc_crossdance"
+  },
+  {
+    "time": 221825,
+    "duration": 1034,
+    "name": "getluckyaltdlc_crossdance_r"
+  },
+  {
+    "time": 223118,
+    "duration": 1551,
+    "name": "getluckyaltdlc_shakeround"
+  },
+  {
+    "time": 223118,
+    "duration": 1551,
+    "name": "getluckyaltdlc_goaway_1"
+  },
+  {
+    "time": 224927,
+    "duration": 1034,
+    "name": "getluckyaltdlc_punchdown"
+  },
+  {
+    "time": 224927,
+    "duration": 1034,
+    "name": "getluckyaltdlc_punchr"
+  },
+  {
+    "time": 225961,
+    "duration": 1034,
+    "name": "getluckyaltdlc_punchl"
+  },
+  {
+    "time": 226995,
+    "duration": 1034,
+    "name": "getluckyaltdlc_punchdown"
+  },
+  {
+    "time": 226995,
+    "duration": 1034,
+    "name": "getluckyaltdlc_punchr_1"
+  },
+  {
+    "time": 228029,
+    "duration": 1035,
+    "name": "getluckyaltdlc_punchl"
+  },
+  {
+    "time": 229064,
+    "duration": 1163,
+    "name": "getluckyaltdlc_rowing_strt1"
+  },
+  {
+    "time": 229323,
+    "duration": 517,
+    "name": "getluckyaltdlc_roll"
+  },
+  {
+    "time": 229840,
+    "duration": 517,
+    "name": "getluckyaltdlc_roll"
+  },
+  {
+    "time": 230227,
+    "duration": 1034,
+    "name": "getluckyaltdlc_rowing_r_end"
+  },
+  {
+    "time": 230357,
+    "duration": 517,
+    "name": "getluckyaltdlc_roll"
+  },
+  {
+    "time": 230874,
+    "duration": 517,
+    "name": "getluckyaltdlc_roll"
+  },
+  {
+    "time": 231261,
+    "duration": 1551,
+    "name": "getluckyaltdlc_magicspread"
+  },
+  {
+    "time": 231391,
+    "duration": 1034,
+    "name": "getluckyaltdlc_magicopen"
+  },
+  {
+    "time": 233200,
+    "duration": 1034,
+    "name": "getluckyaltdlc_punchdown"
+  },
+  {
+    "time": 233200,
+    "duration": 1034,
+    "name": "getluckyaltdlc_punch2"
+  },
+  {
+    "time": 234234,
+    "duration": 1034,
+    "name": "getluckyaltdlc_punchr_2"
+  },
+  {
+    "time": 235268,
+    "duration": 1035,
+    "name": "getluckyaltdlc_punchdown"
+  },
+  {
+    "time": 235268,
+    "duration": 1035,
+    "name": "getluckyaltdlc_punch2_1"
+  },
+  {
+    "time": 236303,
+    "duration": 776,
+    "name": "getluckyaltdlc_punch"
+  },
+  {
+    "time": 237466,
+    "duration": 1034,
+    "name": "getluckyaltdlc_rowing_left"
+  },
+  {
+    "time": 237596,
+    "duration": 517,
+    "name": "getluckyaltdlc_roll"
+  },
+  {
+    "time": 238113,
+    "duration": 517,
+    "name": "getluckyaltdlc_roll"
+  },
+  {
+    "time": 238500,
+    "duration": 1034,
+    "name": "getluckyaltdlc_rowing_l_end"
+  },
+  {
+    "time": 238630,
+    "duration": 517,
+    "name": "getluckyaltdlc_roll"
+  },
+  {
+    "time": 239147,
+    "duration": 517,
+    "name": "getluckyaltdlc_roll"
+  }
+]
